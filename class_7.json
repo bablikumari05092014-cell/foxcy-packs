@@ -1,0 +1,387 @@
+{
+  "packVersion": "2026.1",
+  "className": "Class 7",
+  "board": "BOTH",
+  "chapters": [
+    {
+      "id": "7_m1",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Large Numbers Around Us",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m2",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Arithmetic Expressions",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m3",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. A Peek Beyond the Point",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m4",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Expressions using Letter-Numbers",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m5",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Parallel and Intersecting Lines",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m6",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Number Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m7",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. A Tale of Three Intersecting Lines",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m8",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Working with Fractions",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m9",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Geometric Twins",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m10",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Operations with Integers",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m11",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. Finding Common Ground",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m12",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Another Peek Beyond the Point",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m13",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Connecting the Dots...",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m14",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Constructions and Tilings",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m15",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "15. Finding the Unknown",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_s1",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. The Ever-Evolving World of Science",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s2",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. Exploring Substances: Acidic, Basic, and Neutral",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s3",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Electricity: Circuits and their Components",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s4",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. The World of Metals and Non-metals",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s5",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "5. Changes Around Us: Physical and Chemical",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s6",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. Adolescence: A Stage of Growth and Change",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s7",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Heat Transfer in Nature",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s8",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. Measurement of Time and Motion",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s9",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. Life Processes in Animals",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s10",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Life Processes in Plants",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s11",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. Light: Shadows and Reflections",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s12",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. Earth, Moon, and the Sun",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_ss1",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "1. Geographical Diversity of India",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss2",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "2. Understanding the Weather",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss3",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "3. Climates of India",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss4",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "4. New Beginnings: Cities and States",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss5",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "5. The Rise of Empires",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss6",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "6. The Age of Reorganisation",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss7",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "7. The Gupta Era: An Age of Tireless Creativity",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss8",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "8. How the Land Becomes Sacred",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss9",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "9. From the Rulers to the Ruled: Types of Governments",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss10",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "10. The Constitution of India - An Introduction",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss11",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "11. From Barter to Money",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss12",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "12. Understanding Markets",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss13",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "13. The Story of Indian Farming",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss14",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "14. India and Her Neighbours",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss15",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "15. Empires and Kingdoms: 6th to 10th Centuries",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss16",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "16. Turning Tides: 11th and 12th Centuries",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss17",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "17. India, a Home to Many",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss18",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "18. The State, the Government, and You",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss19",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "19. Infrastructure: Engine of India's Development",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss20",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "20. Banks and the Magic of Finance",
+      "weightageNote": "Exploring Society: India and Beyond"
+    }
+  ],
+  "formulas": [],
+  "quizzes": [],
+  "boardQuestions": [],
+  "weightages": []
+}

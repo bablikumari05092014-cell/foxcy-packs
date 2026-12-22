@@ -1,0 +1,3176 @@
+{
+  "packVersion": "2026.1",
+  "generatedFrom": "Foxcy Built-in Latest Syllabus (All Classes)",
+  "chapters": [
+    {
+      "id": "10_m1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Real Numbers",
+      "weightageNote": "Euclid's Lemma (BSEB) & Fundamental Theorem of Arithmetic"
+    },
+    {
+      "id": "10_m2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Polynomials",
+      "weightageNote": "Zeroes of a Polynomial & Coefficient Relationship"
+    },
+    {
+      "id": "10_m3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. Pair of Linear Equations in Two Variables",
+      "weightageNote": "Graphical, Substitution & Elimination Methods"
+    },
+    {
+      "id": "10_m4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Quadratic Equations",
+      "weightageNote": "Factorisation, Quadratic Formula & Discriminant"
+    },
+    {
+      "id": "10_m5",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Arithmetic Progressions",
+      "weightageNote": "nth Term & Sum of First n Terms"
+    },
+    {
+      "id": "10_m6",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Triangles",
+      "weightageNote": "Thales / BPT Theorem & Similarity Criteria"
+    },
+    {
+      "id": "10_m7",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Coordinate Geometry",
+      "weightageNote": "Distance Formula & Section Formula"
+    },
+    {
+      "id": "10_m8",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Introduction to Trigonometry",
+      "weightageNote": "Trig Ratios & Fundamental Identities"
+    },
+    {
+      "id": "10_m9",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Some Applications of Trigonometry",
+      "weightageNote": "Heights, Distances & Angles of Elevation/Depression"
+    },
+    {
+      "id": "10_m10",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Circles",
+      "weightageNote": "Tangents to a Circle & Perpendicularity Theorem"
+    },
+    {
+      "id": "10_m11",
+      "className": "Class 10",
+      "board": "Bihar Board",
+      "subject": "Mathematics",
+      "chapterName": "11. Constructions (Rachnayein)",
+      "weightageNote": "Line Division & Tangent Construction (BSEB)"
+    },
+    {
+      "id": "10_m12",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Areas Related to Circles",
+      "weightageNote": "Area of Sector & Segment of a Circle"
+    },
+    {
+      "id": "10_m13",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Surface Areas and Volumes",
+      "weightageNote": "Combinations of Solids: Cone, Cylinder, Sphere"
+    },
+    {
+      "id": "10_m14",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Statistics",
+      "weightageNote": "Mean (Direct/Assumed), Median & Mode of Grouped Data"
+    },
+    {
+      "id": "10_m15",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "15. Probability",
+      "weightageNote": "Classical Definition & Complementary Events"
+    },
+    {
+      "id": "10_s1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. Chemical Reactions and Equations",
+      "weightageNote": "Balancing, Combination, Decomposition & Redox"
+    },
+    {
+      "id": "10_s2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. Acids, Bases and Salts",
+      "weightageNote": "pH Scale, Baking Soda, Washing Soda & POP"
+    },
+    {
+      "id": "10_s3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Metals and Non-metals",
+      "weightageNote": "Reactivity Series, Ionic Bonding & Metallurgy"
+    },
+    {
+      "id": "10_s4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. Carbon and its Compounds",
+      "weightageNote": "Covalent Bonding, Homologous Series, Ethanol & Ethanoic Acid"
+    },
+    {
+      "id": "10_s5",
+      "className": "Class 10",
+      "board": "Bihar Board",
+      "subject": "Science",
+      "chapterName": "5. Periodic Classification of Elements",
+      "weightageNote": "Mendeleev & Modern Periodic Table (BSEB)"
+    },
+    {
+      "id": "10_s6",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. Life Processes",
+      "weightageNote": "Nutrition, Respiration, Transportation & Excretion"
+    },
+    {
+      "id": "10_s7",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Control and Coordination",
+      "weightageNote": "Nervous System, Reflex Arc & Plant/Animal Hormones"
+    },
+    {
+      "id": "10_s8",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. How do Organisms Reproduce?",
+      "weightageNote": "Asexual Modes, Flower Structure & Human Reproduction"
+    },
+    {
+      "id": "10_s9",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. Heredity",
+      "weightageNote": "Mendel's Laws of Inheritance & Sex Determination"
+    },
+    {
+      "id": "10_s10",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Light – Reflection and Refraction",
+      "weightageNote": "Mirror/Lens Formula, Magnification & Snell's Law"
+    },
+    {
+      "id": "10_s11",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. The Human Eye and the Colourful World",
+      "weightageNote": "Myopia, Hypermetropia, Prism Dispersion & Scattering"
+    },
+    {
+      "id": "10_s12",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. Electricity",
+      "weightageNote": "Ohm's Law, Series/Parallel Resistors & Joule's Heating"
+    },
+    {
+      "id": "10_s13",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "13. Magnetic Effects of Electric Current",
+      "weightageNote": "Right-Hand Thumb Rule, Solenoid & Domestic Circuits"
+    },
+    {
+      "id": "10_s14",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "14. Our Environment",
+      "weightageNote": "Ecosystem, Food Chains, 10% Law & Ozone Depletion"
+    },
+    {
+      "id": "10_h1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "1. The Rise of Nationalism in Europe",
+      "weightageNote": "French Revolution, Unification of Germany & Italy"
+    },
+    {
+      "id": "10_h2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "2. Nationalism in India",
+      "weightageNote": "Non-Cooperation, Civil Disobedience & Dandi March"
+    },
+    {
+      "id": "10_h3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "3. The Making of a Global World",
+      "weightageNote": "Silk Routes, Bretton Woods & Globalization"
+    },
+    {
+      "id": "10_h4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "4. The Age of Industrialisation",
+      "weightageNote": "Proto-Industrialisation & Indian Textile Factories"
+    },
+    {
+      "id": "10_h5",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "5. Print Culture and the Modern World",
+      "weightageNote": "Gutenberg Press & Print Reform in India"
+    },
+    {
+      "id": "10_g1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "1. Resources and Development",
+      "weightageNote": "Resource Planning, Soil Types & Conservation"
+    },
+    {
+      "id": "10_g2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "2. Forest and Wildlife Resources",
+      "weightageNote": "Biodiversity, Project Tiger & Community Conservation"
+    },
+    {
+      "id": "10_g3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "3. Water Resources",
+      "weightageNote": "Multi-Purpose River Projects & Rainwater Harvesting"
+    },
+    {
+      "id": "10_g4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "4. Agriculture",
+      "weightageNote": "Cropping Seasons (Rabi, Kharif, Zaid) & Major Crops"
+    },
+    {
+      "id": "10_g5",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "5. Minerals and Energy Resources",
+      "weightageNote": "Coal, Petroleum, Non-Conventional Energy"
+    },
+    {
+      "id": "10_g6",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "6. Manufacturing Industries",
+      "weightageNote": "Agro & Mineral Based Industries, Pollution Control"
+    },
+    {
+      "id": "10_g7",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "7. Lifelines of National Economy",
+      "weightageNote": "Roadways, Railways, Waterways & Communication"
+    },
+    {
+      "id": "10_c1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "1. Power Sharing",
+      "weightageNote": "Belgium & Sri Lanka Models, Forms of Power Sharing"
+    },
+    {
+      "id": "10_c2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "2. Federalism",
+      "weightageNote": "Three Lists, Decentralisation & Panchayati Raj"
+    },
+    {
+      "id": "10_c3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "3. Gender, Religion and Caste",
+      "weightageNote": "Secularism, Women's Representation & Social Divisions"
+    },
+    {
+      "id": "10_c4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "4. Political Parties",
+      "weightageNote": "National & State Parties, Electoral Reforms"
+    },
+    {
+      "id": "10_c5",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "5. Outcomes of Democracy",
+      "weightageNote": "Accountability, Economic Growth & Dignity"
+    },
+    {
+      "id": "10_e1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Economics)",
+      "chapterName": "1. Development",
+      "weightageNote": "Per Capita Income, HDI & Sustainability"
+    },
+    {
+      "id": "10_e2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Economics)",
+      "chapterName": "2. Sectors of the Indian Economy",
+      "weightageNote": "Primary, Secondary, Tertiary & Organised/Unorganised"
+    },
+    {
+      "id": "10_e3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Economics)",
+      "chapterName": "3. Money and Credit",
+      "weightageNote": "Formal vs Informal Credit, SHGs & RBI"
+    },
+    {
+      "id": "10_e4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Economics)",
+      "chapterName": "4. Globalisation and the Indian Economy",
+      "weightageNote": "MNCs, WTO & Liberalisation"
+    },
+    {
+      "id": "10_en1",
+      "className": "Class 10",
+      "board": "CBSE",
+      "subject": "English",
+      "chapterName": "First Flight (Prose & Poetry)",
+      "weightageNote": "A Letter to God, Mandela, Anne Frank, Dust of Snow"
+    },
+    {
+      "id": "10_en2",
+      "className": "Class 10",
+      "board": "CBSE",
+      "subject": "English",
+      "chapterName": "Footprints Without Feet",
+      "weightageNote": "Triumph of Surgery, Thief's Story, Bholi, Necklace"
+    },
+    {
+      "id": "10_en_b",
+      "className": "Class 10",
+      "board": "Bihar Board",
+      "subject": "English (Panorama-2)",
+      "chapterName": "Prose, Poetry & Reader (BSEB)",
+      "weightageNote": "The Pace for Living, Me and the Ecology Bit, Gillu"
+    },
+    {
+      "id": "10_hi_c",
+      "className": "Class 10",
+      "board": "CBSE",
+      "subject": "Hindi",
+      "chapterName": "Kshitij-2 & Kritika-2",
+      "weightageNote": "Surdas, Tulsidas, Netaji ka Chashma, Mata ka Aanchal"
+    },
+    {
+      "id": "10_hi_b",
+      "className": "Class 10",
+      "board": "Bihar Board",
+      "subject": "Hindi (Godhuli-2)",
+      "chapterName": "गद्य, काव्य एवं वर्णिका (BSEB)",
+      "weightageNote": "श्रम विभाजन, विष के दाँत, भारत से हम क्या सीखें, दही वाली मंगम्मा"
+    },
+    {
+      "id": "12_p1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "1. Electric Charges and Fields",
+      "weightageNote": "Coulomb's Law, Electric Flux & Gauss's Law"
+    },
+    {
+      "id": "12_p2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "2. Electrostatic Potential and Capacitance",
+      "weightageNote": "Equipotential Surfaces, Parallel Plate Capacitor"
+    },
+    {
+      "id": "12_p3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "3. Current Electricity",
+      "weightageNote": "Drift Velocity, Kirchhoff's Rules & Wheatstone Bridge"
+    },
+    {
+      "id": "12_p4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "4. Moving Charges and Magnetism",
+      "weightageNote": "Biot-Savart Law, Ampere's Law & Moving Coil Galvanometer"
+    },
+    {
+      "id": "12_p5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "5. Magnetism and Matter",
+      "weightageNote": "Bar Magnet, Dia/Para/Ferromagnetic Materials"
+    },
+    {
+      "id": "12_p6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "6. Electromagnetic Induction",
+      "weightageNote": "Faraday's Laws, Lenz's Law, Self & Mutual Inductance"
+    },
+    {
+      "id": "12_p7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "7. Alternating Current",
+      "weightageNote": "LCR Series Circuit, Resonance, Power & Transformer"
+    },
+    {
+      "id": "12_p8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "8. Electromagnetic Waves",
+      "weightageNote": "Displacement Current & EM Spectrum Uses"
+    },
+    {
+      "id": "12_p9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "9. Ray Optics and Optical Instruments",
+      "weightageNote": "TIR, Lens Maker's Formula, Prism & Telescope"
+    },
+    {
+      "id": "12_p10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "10. Wave Optics",
+      "weightageNote": "Huygens Principle, YDSE Interference & Diffraction"
+    },
+    {
+      "id": "12_p11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "11. Dual Nature of Radiation and Matter",
+      "weightageNote": "Photoelectric Effect, Einstein's Eq & de Broglie"
+    },
+    {
+      "id": "12_p12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "12. Atoms",
+      "weightageNote": "Rutherford Model, Bohr Postulates & Hydrogen Spectrum"
+    },
+    {
+      "id": "12_p13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "13. Nuclei",
+      "weightageNote": "Mass Defect, Binding Energy, Fission & Fusion"
+    },
+    {
+      "id": "12_p14",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "14. Semiconductor Electronics",
+      "weightageNote": "Intrinsic/Extrinsic, p-n Junction Diode & Rectifier"
+    },
+    {
+      "id": "12_c0",
+      "className": "Class 12",
+      "board": "Bihar Board",
+      "subject": "Chemistry",
+      "chapterName": "0. The Solid State (BSEB)",
+      "weightageNote": "Crystal Lattices, Packing Efficiency & Defects"
+    },
+    {
+      "id": "12_c1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "1. Solutions",
+      "weightageNote": "Raoult's Law, Colligative Properties & van't Hoff Factor"
+    },
+    {
+      "id": "12_c2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "2. Electrochemistry",
+      "weightageNote": "Nernst Equation, Kohlrausch's Law & Batteries"
+    },
+    {
+      "id": "12_c3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "3. Chemical Kinetics",
+      "weightageNote": "Rate Law, Integrated 0/1st Order & Arrhenius Eq"
+    },
+    {
+      "id": "12_c3b",
+      "className": "Class 12",
+      "board": "Bihar Board",
+      "subject": "Chemistry",
+      "chapterName": "4. Surface Chemistry & p-Block (BSEB)",
+      "weightageNote": "Adsorption, Colloids & Group 15-18 Elements"
+    },
+    {
+      "id": "12_c4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "5. The d- and f-Block Elements",
+      "weightageNote": "Transition Metals, KMnO4, K2Cr2O7 & Lanthanoids"
+    },
+    {
+      "id": "12_c5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "6. Coordination Compounds",
+      "weightageNote": "IUPAC Naming, VBT, Crystal Field Theory & Isomerism"
+    },
+    {
+      "id": "12_c6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "7. Haloalkanes and Haloarenes",
+      "weightageNote": "SN1 vs SN2 Mechanisms, Optical Activity & DDT"
+    },
+    {
+      "id": "12_c7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "8. Alcohols, Phenols and Ethers",
+      "weightageNote": "Lucas Test, Reimer-Tiemann, Kolbe & Williamson"
+    },
+    {
+      "id": "12_c8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "9. Aldehydes, Ketones and Carboxylic Acids",
+      "weightageNote": "Aldol, Cannizzaro, Tollens/Fehling & HVZ Reaction"
+    },
+    {
+      "id": "12_c9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "10. Amines",
+      "weightageNote": "Gabriel Phthalimide, Hoffmann Bromamide & Diazonium"
+    },
+    {
+      "id": "12_c10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "11. Biomolecules",
+      "weightageNote": "Carbohydrates, Proteins, Enzymes, Vitamins & DNA"
+    },
+    {
+      "id": "12_m1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Relations and Functions",
+      "weightageNote": "Equivalence Relations, One-One, Onto & Composition"
+    },
+    {
+      "id": "12_m2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Inverse Trigonometric Functions",
+      "weightageNote": "Principal Value Branch & Domain/Range Properties"
+    },
+    {
+      "id": "12_m3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. Matrices",
+      "weightageNote": "Matrix Algebra, Transpose, Symmetric & Skew-Symmetric"
+    },
+    {
+      "id": "12_m4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Determinants",
+      "weightageNote": "Minors, Cofactors, Adjoint, Inverse & Linear Systems"
+    },
+    {
+      "id": "12_m5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Continuity and Differentiability",
+      "weightageNote": "Chain Rule, Logarithmic & Second Order Derivatives"
+    },
+    {
+      "id": "12_m6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Application of Derivatives",
+      "weightageNote": "Rate of Change, Increasing/Decreasing & Maxima-Minima"
+    },
+    {
+      "id": "12_m7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Integrals",
+      "weightageNote": "Substitution, Partial Fractions, By-Parts & Definite"
+    },
+    {
+      "id": "12_m8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Application of Integrals",
+      "weightageNote": "Area Under Simple Curves & Between Line-Parabola"
+    },
+    {
+      "id": "12_m9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Differential Equations",
+      "weightageNote": "Order/Degree, Variable Separable, Homogeneous & Linear"
+    },
+    {
+      "id": "12_m10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Vector Algebra",
+      "weightageNote": "Dot Product, Cross Product & Direction Cosines"
+    },
+    {
+      "id": "12_m11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. Three Dimensional Geometry",
+      "weightageNote": "Line Equations, Angle & Shortest Distance"
+    },
+    {
+      "id": "12_m12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Linear Programming",
+      "weightageNote": "Feasible Region, Corner Points & Optimal Solution"
+    },
+    {
+      "id": "12_m13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Probability",
+      "weightageNote": "Conditional Probability, Bayes' Theorem & Random Variable"
+    },
+    {
+      "id": "12_b1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "1. Sexual Reproduction in Flowering Plants",
+      "weightageNote": "Pollen, Embryo Sac, Double Fertilisation & Apomixis"
+    },
+    {
+      "id": "12_b2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "2. Human Reproduction",
+      "weightageNote": "Spermatogenesis, Oogenesis, Menstrual Cycle & Placenta"
+    },
+    {
+      "id": "12_b3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "3. Reproductive Health",
+      "weightageNote": "Contraception, MTP, STIs & ART (IVF/ZIFT)"
+    },
+    {
+      "id": "12_b4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "4. Principles of Inheritance and Variation",
+      "weightageNote": "Mendel's Crosses, Linkage & Chromosomal Disorders"
+    },
+    {
+      "id": "12_b5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "5. Molecular Basis of Inheritance",
+      "weightageNote": "DNA Replication, Transcription, Lac Operon & HGP"
+    },
+    {
+      "id": "12_b6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "6. Evolution",
+      "weightageNote": "Miller Experiment, Natural Selection & Hardy-Weinberg"
+    },
+    {
+      "id": "12_b7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "7. Human Health and Disease",
+      "weightageNote": "Immunity, Malaria, Typhoid, AIDS & Cancer"
+    },
+    {
+      "id": "12_b8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "8. Microbes in Human Welfare",
+      "weightageNote": "Bioactive Molecules, Sewage Treatment & Biofertilisers"
+    },
+    {
+      "id": "12_b9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "9. Biotechnology: Principles and Processes",
+      "weightageNote": "Restriction Enzymes, PCR, Gel Electrophoresis & Vectors"
+    },
+    {
+      "id": "12_b10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "10. Biotechnology and its Applications",
+      "weightageNote": "Bt Cotton, Gene Therapy, RNAi & GM Crops"
+    },
+    {
+      "id": "12_b11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "11. Organisms and Populations",
+      "weightageNote": "Population Growth Models & Mutualism/Predation"
+    },
+    {
+      "id": "12_b12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "12. Ecosystem",
+      "weightageNote": "Productivity, Decomposition, Energy Flow & Pyramids"
+    },
+    {
+      "id": "12_b13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "13. Biodiversity and Conservation",
+      "weightageNote": "Species-Area Relationship, Hotspots & In/Ex-situ"
+    },
+    {
+      "id": "12_en_c",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "English",
+      "chapterName": "Flamingo & Vistas",
+      "weightageNote": "The Last Lesson, Deep Water, Indigo, Third Level, Tiger King"
+    },
+    {
+      "id": "12_en_b",
+      "className": "Class 12",
+      "board": "Bihar Board",
+      "subject": "English (Rainbow-2)",
+      "chapterName": "Prose, Poetry & Story of English",
+      "weightageNote": "Indian Civilization & Culture, Bharat is My Home, Sweetest Love"
+    },
+    {
+      "id": "12_hi_c",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "Hindi",
+      "chapterName": "Aroh-2 & Vitan-2",
+      "weightageNote": "Atmaparichay, Bhaktin, Silver Wedding, Joojh"
+    },
+    {
+      "id": "12_hi_b",
+      "className": "Class 12",
+      "board": "Bihar Board",
+      "subject": "Hindi (Digant-2)",
+      "chapterName": "गद्य एवं काव्य खंड (BSEB)",
+      "weightageNote": "बातचीत, उसने कहा था, संपूर्ण क्रांति, कड़बक"
+    },
+    {
+      "id": "6_m1",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Patterns in Mathematics",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m2",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Lines and Angles",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m3",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. Number Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m4",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Data Handling and Presentation",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m5",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Prime Time",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m6",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Perimeter and Area",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m7",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Fractions",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m8",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Playing with Constructions",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m9",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Symmetry",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m10",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. The Other Side of Zero",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_s1",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. The Wonderful World of Science",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s2",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. Diversity in the Living World",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s3",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Mindful Eating: A Path to a Healthy Body",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s4",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. Exploring Magnets",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s5",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "5. Measurement of Length and Motion",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s6",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. Materials Around Us",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s7",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Temperature and its Measurement",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s8",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. A Journey through States of Water",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s9",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. Methods of Separation in Everyday Life",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s10",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Living Creatures: Exploring their Characteristics",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s11",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. Nature's Treasures",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s12",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. Beyond Earth",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_ss1",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "1. Locating Places on the Earth",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss2",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "2. Oceans and Continents",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss3",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "3. Landforms and Life",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss4",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "4. Timeline and Sources of History",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss5",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "5. India, That Is Bharat",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss6",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "6. The Beginnings of Indian Civilisation",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss7",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "7. India's Cultural Roots",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss8",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "8. Unity in Diversity, or 'Many in the One'",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss9",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "9. Family and Community",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss10",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "10. Grassroots Democracy - Part 1: Governance",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss11",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "11. Grassroots Democracy - Part 2: Local Government in Rural Areas",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss12",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "12. Grassroots Democracy - Part 3: Local Government in Urban Areas",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss13",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "13. The Value of Work",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss14",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "14. Economic Activities Around Us",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_m1",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Large Numbers Around Us",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m2",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Arithmetic Expressions",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m3",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. A Peek Beyond the Point",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m4",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Expressions using Letter-Numbers",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m5",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Parallel and Intersecting Lines",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m6",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Number Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m7",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. A Tale of Three Intersecting Lines",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m8",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Working with Fractions",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m9",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Geometric Twins",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m10",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Operations with Integers",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m11",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. Finding Common Ground",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m12",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Another Peek Beyond the Point",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m13",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Connecting the Dots...",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m14",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Constructions and Tilings",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_m15",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "15. Finding the Unknown",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "7_s1",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. The Ever-Evolving World of Science",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s2",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. Exploring Substances: Acidic, Basic, and Neutral",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s3",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Electricity: Circuits and their Components",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s4",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. The World of Metals and Non-metals",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s5",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "5. Changes Around Us: Physical and Chemical",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s6",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. Adolescence: A Stage of Growth and Change",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s7",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Heat Transfer in Nature",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s8",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. Measurement of Time and Motion",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s9",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. Life Processes in Animals",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s10",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Life Processes in Plants",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s11",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. Light: Shadows and Reflections",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_s12",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. Earth, Moon, and the Sun",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "7_ss1",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "1. Geographical Diversity of India",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss2",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "2. Understanding the Weather",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss3",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "3. Climates of India",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss4",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "4. New Beginnings: Cities and States",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss5",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "5. The Rise of Empires",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss6",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "6. The Age of Reorganisation",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss7",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "7. The Gupta Era: An Age of Tireless Creativity",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss8",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "8. How the Land Becomes Sacred",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss9",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "9. From the Rulers to the Ruled: Types of Governments",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss10",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "10. The Constitution of India - An Introduction",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss11",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "11. From Barter to Money",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss12",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "12. Understanding Markets",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss13",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "13. The Story of Indian Farming",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss14",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "14. India and Her Neighbours",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss15",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "15. Empires and Kingdoms: 6th to 10th Centuries",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss16",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "16. Turning Tides: 11th and 12th Centuries",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss17",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "17. India, a Home to Many",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss18",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "18. The State, the Government, and You",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss19",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "19. Infrastructure: Engine of India's Development",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "7_ss20",
+      "className": "Class 7",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "20. Banks and the Magic of Finance",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_m1",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. A Square and A Cube",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m2",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Power Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m3",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. A Story of Numbers",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m4",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Quadrilaterals",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m5",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Number Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m6",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. We Distribute, Yet Things Multiply",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m7",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Proportional Reasoning-1",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m8",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Fractions in Disguise",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m9",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. The Baudhayana-Pythagoras Theorem",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m10",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Proportional Reasoning-2",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m11",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. Exploring Some Geometric Themes",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m12",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Tales by Dots and Lines",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m13",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Algebra Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m14",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Area",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_s1",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. Exploring the Investigative World of Science",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s2",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. The Invisible Living World: Beyond Our Naked Eye",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s3",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Health: The Ultimate Treasure",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s4",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. Electricity: Magnetic and Heating Effects",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s5",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "5. Exploring Forces",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s6",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. Pressure, Winds, Storms, and Cyclones",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s7",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Particulate Nature of Matter",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s8",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. Nature of Matter: Elements, Compounds, and Mixtures",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s9",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. The Amazing World of Solutes, Solvents, and Solutions",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s10",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Light: Mirrors and Lenses",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s11",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. Keeping Time with the Skies",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s12",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. How Nature Works in Harmony",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s13",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "13. Our Home: Earth, a Unique Life Sustaining Planet",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_ss1",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "1. Natural Resources and Their Use",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss2",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "2. Reshaping India's Political Map",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss3",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "3. The Rise of the Marathas",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss4",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "4. The Colonial Era in India",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss5",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "5. Universal Franchise and India's Electoral System",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss6",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "6. The Parliamentary System: Legislature and Executive",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss7",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "7. Factors of Production",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss8",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "8. World Geography: Some Glimpses",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss9",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "9. India's Long Road to Independence",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss10",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "10. A Journey Through Indian Architecture",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss11",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "11. The Role of the Judiciary in Our Society",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss12",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "12. Citizenship: Rights and Duties",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss13",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "13. Dynamics of Population",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss14",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "14. India's Urban Landscape",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss15",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "15. Cultural Currents: 13th to 17th Centuries",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "9_m1",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Orienting Yourself: The Use of Coordinates",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m2",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Introduction to Linear Polynomials",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m3",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. The World of Numbers",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m4",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Exploring Algebraic Identities",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m5",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. I'm Up and Down, and Round and Round",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m6",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Measuring Space: Perimeter and Area",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m7",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. The Mathematics of Maybe: Introduction to Probability",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m8",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Predicting What Comes Next: Exploring Sequences and Progressions",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m9",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Propositions and their Converses",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m10",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. How Quantities Combine: Understanding Data",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m11",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. The World of Algorithms",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m12",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Quadrilaterals",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m13",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Two Variables, One Line",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m14",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Math of Space: Surface Area and Volume",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_s1",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. Exploration: Entering the World of Secondary Science",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s2",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. Cell: The Building Block of Life",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s3",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Tissues in Action",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s4",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. Describing Motion Around Us",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s5",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "5. Exploring Mixtures and their Separation",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s6",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. How Forces Affect Motion",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s7",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Work, Energy, and Simple Machines",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s8",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. Journey Inside the Atom",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s9",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. Atomic Foundations of Matter",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s10",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Sound Waves: Characteristics and Applications",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s11",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. Reproduction: How Life Continues",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s12",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. Patterns in Life: Diversity and Classification",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s13",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "13. Earth as a System: Energy, Matter, and Life",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_ss1",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "1. Understanding Social Science",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss2",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "2. Shaping of the Earth's Surface",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss3",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "3. Atmosphere and Climate",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss4",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "4. Early Humans and Beginning of Civilisation",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss5",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "5. State and Society up to 1000 CE",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss6",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "6. Democracy",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss7",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "7. Elections",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss8",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "8. Building Blocks in Economics: The Problem of Choice",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss9",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "9. The Price Puzzle: What Drives the Market",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss10",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "10. Oceans and Life",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss11",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "11. Life on Earth",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss12",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "12. Resistance and Resilience (1000-1700 CE)",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss13",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "13. Governance and Public Policy",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss14",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "14. Managing Your Personal Finances",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss15",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "15. From Ideas to Startups",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "11_p1",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "1. Units and Measurements",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p2",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "2. Motion in a Straight Line",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p3",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "3. Motion in a Plane",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p4",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "4. Laws of Motion",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p5",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "5. Work, Energy and Power",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p6",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "6. System of Particles and Rotational Motion",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p7",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "7. Gravitation",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p8",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "8. Mechanical Properties of Solids",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p9",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "9. Mechanical Properties of Fluids",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p10",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "10. Thermal Properties of Matter",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p11",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "11. Thermodynamics",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p12",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "12. Kinetic Theory",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p13",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "13. Oscillations",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p14",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "14. Waves",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_c1",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "1. Some Basic Concepts of Chemistry",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c2",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "2. Structure of Atom",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c3",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "3. Classification of Elements and Periodicity in Properties",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c4",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "4. Chemical Bonding and Molecular Structure",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c5",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "5. Thermodynamics",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c6",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "6. Equilibrium",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c7",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "7. Redox Reactions",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c8",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "8. Organic Chemistry: Some Basic Principles and Techniques",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c9",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "9. Hydrocarbons",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_m1",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Sets",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m2",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Relations and Functions",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m3",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. Trigonometric Functions",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m4",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Complex Numbers and Quadratic Equations",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m5",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Linear Inequalities",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m6",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Permutations and Combinations",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m7",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Binomial Theorem",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m8",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Sequences and Series",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m9",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Straight Lines",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m10",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Conic Sections",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m11",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. Introduction to Three Dimensional Geometry",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m12",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Limits and Derivatives",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m13",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Statistics",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m14",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Probability",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_b1",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "1. The Living World",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b2",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "2. Biological Classification",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b3",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "3. Plant Kingdom",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b4",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "4. Animal Kingdom",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b5",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "5. Morphology of Flowering Plants",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b6",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "6. Anatomy of Flowering Plants",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b7",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "7. Structural Organisation in Animals",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b8",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "8. Cell: The Unit of Life",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b9",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "9. Biomolecules",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b10",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "10. Cell Cycle and Cell Division",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b11",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "11. Photosynthesis in Higher Plants",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b12",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "12. Respiration in Plants",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b13",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "13. Plant Growth and Development",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b14",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "14. Breathing and Exchange of Gases",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b15",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "15. Body Fluids and Circulation",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b16",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "16. Excretory Products and their Elimination",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b17",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "17. Locomotion and Movement",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b18",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "18. Neural Control and Coordination",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b19",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "19. Chemical Coordination and Integration",
+      "weightageNote": "NCERT Biology (Class 11)"
+    }
+  ],
+  "formulas": [
+    {
+      "title": "Coulomb's Law (Vector/Scalar)",
+      "formula": "F = (1 / 4πε₀) · (q₁q₂ / r²)",
+      "explanation": "1/(4πε₀) = 9 × 10⁹ N·m²/C² in vacuum.",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "className": "Class 12"
+    },
+    {
+      "title": "Gauss's Law",
+      "formula": "Φ = ∮ E · dA = q_enclosed / ε₀",
+      "explanation": "Total electric flux through any closed Gaussian surface.",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "className": "Class 12"
+    },
+    {
+      "title": "Electric Field Due to Dipole",
+      "formula": "E_axial = 2kp/r³, E_eq = kp/r³",
+      "explanation": "For short dipole (r >> a), axial field is twice equatorial.",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "className": "Class 12"
+    },
+    {
+      "title": "Capacitance & Energy Stored",
+      "formula": "C = ε₀A / d, U = ½CV² = Q²/(2C)",
+      "explanation": "With dielectric K: C' = K·C.",
+      "subject": "Physics",
+      "chapter": "2. Electrostatic Potential and Capacitance",
+      "className": "Class 12"
+    },
+    {
+      "title": "Drift Velocity & Current",
+      "formula": "I = n·e·A·v_d, v_d = (eE/m)τ",
+      "explanation": "Connects microscopic drift velocity to macroscopic current.",
+      "subject": "Physics",
+      "chapter": "3. Current Electricity",
+      "className": "Class 12"
+    },
+    {
+      "title": "Wheatstone Bridge Balance",
+      "formula": "P / Q = R / S",
+      "explanation": "Zero galvanometer deflection condition.",
+      "subject": "Physics",
+      "chapter": "3. Current Electricity",
+      "className": "Class 12"
+    },
+    {
+      "title": "Biot-Savart & Circular Loop",
+      "formula": "B_center = μ₀I / (2R)",
+      "explanation": "Magnetic field at center of circular coil of N turns: Nμ₀I/(2R).",
+      "subject": "Physics",
+      "chapter": "4. Moving Charges and Magnetism",
+      "className": "Class 12"
+    },
+    {
+      "title": "Force on Moving Charge",
+      "formula": "F = q(v × B) = qvB sinθ",
+      "explanation": "Radius of circular path r = mv/(qB).",
+      "subject": "Physics",
+      "chapter": "4. Moving Charges and Magnetism",
+      "className": "Class 12"
+    },
+    {
+      "title": "Faraday's Law & Motional EMF",
+      "formula": "ε = -dΦ_B / dt, ε_rod = B·l·v",
+      "explanation": "Negative sign represents Lenz's Law opposition.",
+      "subject": "Physics",
+      "chapter": "6. Electromagnetic Induction",
+      "className": "Class 12"
+    },
+    {
+      "title": "LCR Impedance & Resonance",
+      "formula": "Z = √[R² + (X_L - X_C)²], f₀ = 1/(2π√LC)",
+      "explanation": "At resonance X_L = X_C, Z = R and power factor cosφ = 1.",
+      "subject": "Physics",
+      "chapter": "7. Alternating Current",
+      "className": "Class 12"
+    },
+    {
+      "title": "Lens Maker's Formula",
+      "formula": "1/f = (n₂/n₁ - 1)(1/R₁ - 1/R₂)",
+      "explanation": "Crucial for 5-mark board ray optics derivations.",
+      "subject": "Physics",
+      "chapter": "9. Ray Optics and Optical Instruments",
+      "className": "Class 12"
+    },
+    {
+      "title": "Prism Minimum Deviation",
+      "formula": "n = sin[(A + δ_m)/2] / sin(A/2)",
+      "explanation": "Refractive index of prism material.",
+      "subject": "Physics",
+      "chapter": "9. Ray Optics and Optical Instruments",
+      "className": "Class 12"
+    },
+    {
+      "title": "YDSE Fringe Width",
+      "formula": "β = λD / d",
+      "explanation": "Distance between two consecutive bright or dark fringes.",
+      "subject": "Physics",
+      "chapter": "10. Wave Optics",
+      "className": "Class 12"
+    },
+    {
+      "title": "Einstein's Photoelectric Eq",
+      "formula": "K_max = hν - φ₀ = eV₀",
+      "explanation": "φ₀ = hν₀ is the work function of the metal.",
+      "subject": "Physics",
+      "chapter": "11. Dual Nature of Radiation and Matter",
+      "className": "Class 12"
+    },
+    {
+      "title": "de Broglie Wavelength",
+      "formula": "λ = h / p = h / √(2m·qV)",
+      "explanation": "For electron accelerated through V volts: λ ≈ 12.27 / √V Å.",
+      "subject": "Physics",
+      "chapter": "11. Dual Nature of Radiation and Matter",
+      "className": "Class 12"
+    },
+    {
+      "title": "Bohr Radius & Energy",
+      "formula": "r_n = 0.529(n²/Z) Å, E_n = -13.6(Z²/n²) eV",
+      "explanation": "Ground state Hydrogen energy = -13.6 eV.",
+      "subject": "Physics",
+      "chapter": "12. Atoms",
+      "className": "Class 12"
+    },
+    {
+      "title": "Raoult's Law & Colligative",
+      "formula": "ΔT_b = i·K_b·m, π = i·C·R·T",
+      "explanation": "i = van't Hoff factor for association/dissociation.",
+      "subject": "Chemistry",
+      "chapter": "1. Solutions",
+      "className": "Class 12"
+    },
+    {
+      "title": "Nernst Equation (298 K)",
+      "formula": "E_cell = E°_cell - (0.0591 / n) log Q",
+      "explanation": "At equilibrium E_cell = 0 and ΔG° = -nFE°_cell.",
+      "subject": "Chemistry",
+      "chapter": "2. Electrochemistry",
+      "className": "Class 12"
+    },
+    {
+      "title": "Kohlrausch's Law",
+      "formula": "Λ°_m(AxBy) = x·λ°(A⁺) + y·λ°(B⁻)",
+      "explanation": "Used to find degree of dissociation α = Λ_m / Λ°_m.",
+      "subject": "Chemistry",
+      "chapter": "2. Electrochemistry",
+      "className": "Class 12"
+    },
+    {
+      "title": "First Order Rate & Half-Life",
+      "formula": "k = (2.303/t) log([R]₀/[R]), t₁/₂ = 0.693/k",
+      "explanation": "Half-life of 1st order reaction is independent of [R]₀.",
+      "subject": "Chemistry",
+      "chapter": "3. Chemical Kinetics",
+      "className": "Class 12"
+    },
+    {
+      "title": "Arrhenius Equation",
+      "formula": "k = A·e^(-E_a / RT)",
+      "explanation": "log(k₂/k₁) = (E_a / 2.303R)[1/T₁ - 1/T₂].",
+      "subject": "Chemistry",
+      "chapter": "3. Chemical Kinetics",
+      "className": "Class 12"
+    },
+    {
+      "title": "Inverse Trig Identities",
+      "formula": "sin⁻¹x + cos⁻¹x = π/2, tan⁻¹x + tan⁻¹y = tan⁻¹((x+y)/(1-xy))",
+      "explanation": "Valid for xy < 1 and x,y ∈ [-1,1].",
+      "subject": "Mathematics",
+      "chapter": "2. Inverse Trigonometric Functions",
+      "className": "Class 12"
+    },
+    {
+      "title": "Matrix Adjoint & Inverse",
+      "formula": "A⁻¹ = adj(A) / |A|, A·adj(A) = |A|I",
+      "explanation": "Matrix is invertible iff |A| ≠ 0 (non-singular).",
+      "subject": "Mathematics",
+      "chapter": "4. Determinants",
+      "className": "Class 12"
+    },
+    {
+      "title": "Standard Integrals",
+      "formula": "∫ dx/(x²-a²) = (1/2a)ln|(x-a)/(x+a)|",
+      "explanation": "∫ eˣ[f(x)+f'(x)]dx = eˣf(x) + C.",
+      "subject": "Mathematics",
+      "chapter": "7. Integrals",
+      "className": "Class 12"
+    },
+    {
+      "title": "Linear Differential Equation",
+      "formula": "dy/dx + Py = Q ⇒ y·IF = ∫ Q·IF dx + C",
+      "explanation": "Integrating Factor IF = e^(∫ P dx).",
+      "subject": "Mathematics",
+      "chapter": "9. Differential Equations",
+      "className": "Class 12"
+    },
+    {
+      "title": "Shortest Distance (Skew Lines)",
+      "formula": "d = |(a₂ - a₁)·(b₁ × b₂)| / |b₁ × b₂|",
+      "explanation": "Lines are coplanar if numerator is 0.",
+      "subject": "Mathematics",
+      "chapter": "11. Three Dimensional Geometry",
+      "className": "Class 12"
+    },
+    {
+      "title": "Bayes' Theorem",
+      "formula": "P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ) / Σ P(Eⱼ)P(A|Eⱼ)",
+      "explanation": "Posterior probability given event A occurred.",
+      "subject": "Mathematics",
+      "chapter": "13. Probability",
+      "className": "Class 12"
+    },
+    {
+      "title": "Quadratic Formula & Roots",
+      "formula": "x = [-b ± √(b² - 4ac)] / 2a",
+      "explanation": "D = b² - 4ac > 0 (real distinct), D = 0 (equal).",
+      "subject": "Mathematics",
+      "chapter": "4. Quadratic Equations",
+      "className": "Class 10"
+    },
+    {
+      "title": "AP nth Term & Sum",
+      "formula": "a_n = a + (n-1)d, S_n = (n/2)[2a + (n-1)d]",
+      "explanation": "Sum using last term l: S_n = (n/2)(a + l).",
+      "subject": "Mathematics",
+      "chapter": "5. Arithmetic Progressions",
+      "className": "Class 10"
+    },
+    {
+      "title": "Distance & Section Formula",
+      "formula": "d = √[(x₂-x₁)² + (y₂-y₁)²]",
+      "explanation": "Section: ((m₁x₂+m₂x₁)/(m₁+m₂), (m₁y₂+m₂y₁)/(m₁+m₂)).",
+      "subject": "Mathematics",
+      "chapter": "7. Coordinate Geometry",
+      "className": "Class 10"
+    },
+    {
+      "title": "Trigonometric Identities",
+      "formula": "sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ, 1 + cot²θ = cosec²θ",
+      "explanation": "sin(90°-θ) = cosθ.",
+      "subject": "Mathematics",
+      "chapter": "8. Introduction to Trigonometry",
+      "className": "Class 10"
+    },
+    {
+      "title": "Mirror & Lens Formula",
+      "formula": "1/f = 1/v + 1/u (Mirror), 1/f = 1/v - 1/u (Lens)",
+      "explanation": "Power P = 1/f(m) in Dioptres (D).",
+      "subject": "Science",
+      "chapter": "10. Light – Reflection and Refraction",
+      "className": "Class 10"
+    },
+    {
+      "title": "Ohm's Law & Power",
+      "formula": "V = IR, P = VI = I²R = V²/R, H = I²Rt",
+      "explanation": "1 kWh = 3.6 × 10⁶ Joules.",
+      "subject": "Science",
+      "chapter": "12. Electricity",
+      "className": "Class 10"
+    }
+  ],
+  "quizzes": [
+    {
+      "question": "If A is a 3x3 matrix and |A| = 5, then |adj(A)| equals:",
+      "options": [
+        "5",
+        "25",
+        "125",
+        "1/5"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Determinants"
+    },
+    {
+      "question": "The principal value of sin⁻¹(-1/2) is:",
+      "options": [
+        "π/6",
+        "-π/6",
+        "π/3",
+        "-π/3"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Inverse Trig"
+    },
+    {
+      "question": "Derivative of e^(sin x) with respect to x is:",
+      "options": [
+        "cos x · e^(sin x)",
+        "sin x · e^(cos x)",
+        "e^(sin x)",
+        "-cos x · e^(sin x)"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Continuity & Diff"
+    },
+    {
+      "question": "∫ dx / (1 + x²) equals:",
+      "options": [
+        "sin⁻¹x + C",
+        "tan⁻¹x + C",
+        "sec⁻¹x + C",
+        "log|1+x²| + C"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Integrals"
+    },
+    {
+      "question": "The order and degree of (d²y/dx²)³ + (dy/dx)² + y = 0 are:",
+      "options": [
+        "Order 2, Degree 3",
+        "Order 3, Degree 2",
+        "Order 2, Degree 2",
+        "Order 1, Degree 3"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Differential Eq"
+    },
+    {
+      "question": "If |a × b| = |a · b|, the angle between vectors a and b is:",
+      "options": [
+        "0°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Vector Algebra"
+    },
+    {
+      "question": "If P(A) = 0.4, P(B) = 0.5 and A, B are independent, then P(A ∩ B) is:",
+      "options": [
+        "0.9",
+        "0.2",
+        "0.1",
+        "0.25"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Probability"
+    },
+    {
+      "question": "SI unit of Electric Flux is:",
+      "options": [
+        "N·m²/C",
+        "N/C",
+        "C/m²",
+        "V/m"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Electrostatics"
+    },
+    {
+      "question": "In an LCR series circuit at resonance, power factor cosφ is:",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "∞"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Alternating Current"
+    },
+    {
+      "question": "Which unit has NO effect of temperature on concentration?",
+      "options": [
+        "Molarity",
+        "Normality",
+        "Molality",
+        "Formality"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Chemistry: Solutions"
+    },
+    {
+      "question": "Unit of rate constant k for a First Order reaction is:",
+      "options": [
+        "mol L⁻¹ s⁻¹",
+        "s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "L² mol⁻² s⁻¹"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Chemistry: Kinetics"
+    },
+    {
+      "question": "HCF(96, 404) × LCM(96, 404) equals:",
+      "options": [
+        "96 × 404",
+        "96 + 404",
+        "404 / 96",
+        "4"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Real Numbers"
+    },
+    {
+      "question": "If discriminant D = b² - 4ac = 0, the quadratic equation has:",
+      "options": [
+        "No real roots",
+        "Two distinct real roots",
+        "Two equal real roots",
+        "Infinite roots"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Quadratic Eq"
+    },
+    {
+      "question": "10th term of the AP: 2, 7, 12, ... is:",
+      "options": [
+        "45",
+        "47",
+        "49",
+        "52"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Arithmetic Prog"
+    },
+    {
+      "question": "Distance of point P(3, 4) from the origin (0, 0) is:",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Coordinate Geo"
+    },
+    {
+      "question": "Value of 9 sec²A - 9 tan²A is:",
+      "options": [
+        "1",
+        "9",
+        "8",
+        "0"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Trigonometry"
+    },
+    {
+      "question": "Probability of a sure (certain) event is always:",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "-1"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Probability"
+    },
+    {
+      "question": "pH of pure neutral water at 25°C is:",
+      "options": [
+        "0",
+        "5",
+        "7",
+        "14"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 10",
+      "chapter": "Science: Acids & Bases"
+    },
+    {
+      "question": "SI unit of Power of a Lens is:",
+      "options": [
+        "Watt",
+        "Dioptre",
+        "Joule",
+        "Tesla"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 10",
+      "chapter": "Science: Light"
+    }
+  ],
+  "boardQuestions": [],
+  "weightages": []
+}

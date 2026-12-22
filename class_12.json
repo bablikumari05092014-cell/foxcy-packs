@@ -1,0 +1,809 @@
+{
+  "packVersion": "2026.1",
+  "className": "Class 12",
+  "board": "BOTH",
+  "chapters": [
+    {
+      "id": "12_p1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "1. Electric Charges and Fields",
+      "weightageNote": "Coulomb's Law, Electric Flux & Gauss's Law"
+    },
+    {
+      "id": "12_p2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "2. Electrostatic Potential and Capacitance",
+      "weightageNote": "Equipotential Surfaces, Parallel Plate Capacitor"
+    },
+    {
+      "id": "12_p3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "3. Current Electricity",
+      "weightageNote": "Drift Velocity, Kirchhoff's Rules & Wheatstone Bridge"
+    },
+    {
+      "id": "12_p4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "4. Moving Charges and Magnetism",
+      "weightageNote": "Biot-Savart Law, Ampere's Law & Moving Coil Galvanometer"
+    },
+    {
+      "id": "12_p5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "5. Magnetism and Matter",
+      "weightageNote": "Bar Magnet, Dia/Para/Ferromagnetic Materials"
+    },
+    {
+      "id": "12_p6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "6. Electromagnetic Induction",
+      "weightageNote": "Faraday's Laws, Lenz's Law, Self & Mutual Inductance"
+    },
+    {
+      "id": "12_p7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "7. Alternating Current",
+      "weightageNote": "LCR Series Circuit, Resonance, Power & Transformer"
+    },
+    {
+      "id": "12_p8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "8. Electromagnetic Waves",
+      "weightageNote": "Displacement Current & EM Spectrum Uses"
+    },
+    {
+      "id": "12_p9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "9. Ray Optics and Optical Instruments",
+      "weightageNote": "TIR, Lens Maker's Formula, Prism & Telescope"
+    },
+    {
+      "id": "12_p10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "10. Wave Optics",
+      "weightageNote": "Huygens Principle, YDSE Interference & Diffraction"
+    },
+    {
+      "id": "12_p11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "11. Dual Nature of Radiation and Matter",
+      "weightageNote": "Photoelectric Effect, Einstein's Eq & de Broglie"
+    },
+    {
+      "id": "12_p12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "12. Atoms",
+      "weightageNote": "Rutherford Model, Bohr Postulates & Hydrogen Spectrum"
+    },
+    {
+      "id": "12_p13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "13. Nuclei",
+      "weightageNote": "Mass Defect, Binding Energy, Fission & Fusion"
+    },
+    {
+      "id": "12_p14",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "14. Semiconductor Electronics",
+      "weightageNote": "Intrinsic/Extrinsic, p-n Junction Diode & Rectifier"
+    },
+    {
+      "id": "12_c0",
+      "className": "Class 12",
+      "board": "Bihar Board",
+      "subject": "Chemistry",
+      "chapterName": "0. The Solid State (BSEB)",
+      "weightageNote": "Crystal Lattices, Packing Efficiency & Defects"
+    },
+    {
+      "id": "12_c1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "1. Solutions",
+      "weightageNote": "Raoult's Law, Colligative Properties & van't Hoff Factor"
+    },
+    {
+      "id": "12_c2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "2. Electrochemistry",
+      "weightageNote": "Nernst Equation, Kohlrausch's Law & Batteries"
+    },
+    {
+      "id": "12_c3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "3. Chemical Kinetics",
+      "weightageNote": "Rate Law, Integrated 0/1st Order & Arrhenius Eq"
+    },
+    {
+      "id": "12_c3b",
+      "className": "Class 12",
+      "board": "Bihar Board",
+      "subject": "Chemistry",
+      "chapterName": "4. Surface Chemistry & p-Block (BSEB)",
+      "weightageNote": "Adsorption, Colloids & Group 15-18 Elements"
+    },
+    {
+      "id": "12_c4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "5. The d- and f-Block Elements",
+      "weightageNote": "Transition Metals, KMnO4, K2Cr2O7 & Lanthanoids"
+    },
+    {
+      "id": "12_c5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "6. Coordination Compounds",
+      "weightageNote": "IUPAC Naming, VBT, Crystal Field Theory & Isomerism"
+    },
+    {
+      "id": "12_c6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "7. Haloalkanes and Haloarenes",
+      "weightageNote": "SN1 vs SN2 Mechanisms, Optical Activity & DDT"
+    },
+    {
+      "id": "12_c7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "8. Alcohols, Phenols and Ethers",
+      "weightageNote": "Lucas Test, Reimer-Tiemann, Kolbe & Williamson"
+    },
+    {
+      "id": "12_c8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "9. Aldehydes, Ketones and Carboxylic Acids",
+      "weightageNote": "Aldol, Cannizzaro, Tollens/Fehling & HVZ Reaction"
+    },
+    {
+      "id": "12_c9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "10. Amines",
+      "weightageNote": "Gabriel Phthalimide, Hoffmann Bromamide & Diazonium"
+    },
+    {
+      "id": "12_c10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "11. Biomolecules",
+      "weightageNote": "Carbohydrates, Proteins, Enzymes, Vitamins & DNA"
+    },
+    {
+      "id": "12_m1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Relations and Functions",
+      "weightageNote": "Equivalence Relations, One-One, Onto & Composition"
+    },
+    {
+      "id": "12_m2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Inverse Trigonometric Functions",
+      "weightageNote": "Principal Value Branch & Domain/Range Properties"
+    },
+    {
+      "id": "12_m3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. Matrices",
+      "weightageNote": "Matrix Algebra, Transpose, Symmetric & Skew-Symmetric"
+    },
+    {
+      "id": "12_m4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Determinants",
+      "weightageNote": "Minors, Cofactors, Adjoint, Inverse & Linear Systems"
+    },
+    {
+      "id": "12_m5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Continuity and Differentiability",
+      "weightageNote": "Chain Rule, Logarithmic & Second Order Derivatives"
+    },
+    {
+      "id": "12_m6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Application of Derivatives",
+      "weightageNote": "Rate of Change, Increasing/Decreasing & Maxima-Minima"
+    },
+    {
+      "id": "12_m7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Integrals",
+      "weightageNote": "Substitution, Partial Fractions, By-Parts & Definite"
+    },
+    {
+      "id": "12_m8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Application of Integrals",
+      "weightageNote": "Area Under Simple Curves & Between Line-Parabola"
+    },
+    {
+      "id": "12_m9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Differential Equations",
+      "weightageNote": "Order/Degree, Variable Separable, Homogeneous & Linear"
+    },
+    {
+      "id": "12_m10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Vector Algebra",
+      "weightageNote": "Dot Product, Cross Product & Direction Cosines"
+    },
+    {
+      "id": "12_m11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. Three Dimensional Geometry",
+      "weightageNote": "Line Equations, Angle & Shortest Distance"
+    },
+    {
+      "id": "12_m12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Linear Programming",
+      "weightageNote": "Feasible Region, Corner Points & Optimal Solution"
+    },
+    {
+      "id": "12_m13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Probability",
+      "weightageNote": "Conditional Probability, Bayes' Theorem & Random Variable"
+    },
+    {
+      "id": "12_b1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "1. Sexual Reproduction in Flowering Plants",
+      "weightageNote": "Pollen, Embryo Sac, Double Fertilisation & Apomixis"
+    },
+    {
+      "id": "12_b2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "2. Human Reproduction",
+      "weightageNote": "Spermatogenesis, Oogenesis, Menstrual Cycle & Placenta"
+    },
+    {
+      "id": "12_b3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "3. Reproductive Health",
+      "weightageNote": "Contraception, MTP, STIs & ART (IVF/ZIFT)"
+    },
+    {
+      "id": "12_b4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "4. Principles of Inheritance and Variation",
+      "weightageNote": "Mendel's Crosses, Linkage & Chromosomal Disorders"
+    },
+    {
+      "id": "12_b5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "5. Molecular Basis of Inheritance",
+      "weightageNote": "DNA Replication, Transcription, Lac Operon & HGP"
+    },
+    {
+      "id": "12_b6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "6. Evolution",
+      "weightageNote": "Miller Experiment, Natural Selection & Hardy-Weinberg"
+    },
+    {
+      "id": "12_b7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "7. Human Health and Disease",
+      "weightageNote": "Immunity, Malaria, Typhoid, AIDS & Cancer"
+    },
+    {
+      "id": "12_b8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "8. Microbes in Human Welfare",
+      "weightageNote": "Bioactive Molecules, Sewage Treatment & Biofertilisers"
+    },
+    {
+      "id": "12_b9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "9. Biotechnology: Principles and Processes",
+      "weightageNote": "Restriction Enzymes, PCR, Gel Electrophoresis & Vectors"
+    },
+    {
+      "id": "12_b10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "10. Biotechnology and its Applications",
+      "weightageNote": "Bt Cotton, Gene Therapy, RNAi & GM Crops"
+    },
+    {
+      "id": "12_b11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "11. Organisms and Populations",
+      "weightageNote": "Population Growth Models & Mutualism/Predation"
+    },
+    {
+      "id": "12_b12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "12. Ecosystem",
+      "weightageNote": "Productivity, Decomposition, Energy Flow & Pyramids"
+    },
+    {
+      "id": "12_b13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "13. Biodiversity and Conservation",
+      "weightageNote": "Species-Area Relationship, Hotspots & In/Ex-situ"
+    },
+    {
+      "id": "12_en_c",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "English",
+      "chapterName": "Flamingo & Vistas",
+      "weightageNote": "The Last Lesson, Deep Water, Indigo, Third Level, Tiger King"
+    },
+    {
+      "id": "12_en_b",
+      "className": "Class 12",
+      "board": "Bihar Board",
+      "subject": "English (Rainbow-2)",
+      "chapterName": "Prose, Poetry & Story of English",
+      "weightageNote": "Indian Civilization & Culture, Bharat is My Home, Sweetest Love"
+    },
+    {
+      "id": "12_hi_c",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "Hindi",
+      "chapterName": "Aroh-2 & Vitan-2",
+      "weightageNote": "Atmaparichay, Bhaktin, Silver Wedding, Joojh"
+    },
+    {
+      "id": "12_hi_b",
+      "className": "Class 12",
+      "board": "Bihar Board",
+      "subject": "Hindi (Digant-2)",
+      "chapterName": "गद्य एवं काव्य खंड (BSEB)",
+      "weightageNote": "बातचीत, उसने कहा था, संपूर्ण क्रांति, कड़बक"
+    }
+  ],
+  "formulas": [
+    {
+      "title": "Coulomb's Law (Vector/Scalar)",
+      "formula": "F = (1 / 4πε₀) · (q₁q₂ / r²)",
+      "explanation": "1/(4πε₀) = 9 × 10⁹ N·m²/C² in vacuum.",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "className": "Class 12"
+    },
+    {
+      "title": "Gauss's Law",
+      "formula": "Φ = ∮ E · dA = q_enclosed / ε₀",
+      "explanation": "Total electric flux through any closed Gaussian surface.",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "className": "Class 12"
+    },
+    {
+      "title": "Electric Field Due to Dipole",
+      "formula": "E_axial = 2kp/r³, E_eq = kp/r³",
+      "explanation": "For short dipole (r >> a), axial field is twice equatorial.",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "className": "Class 12"
+    },
+    {
+      "title": "Capacitance & Energy Stored",
+      "formula": "C = ε₀A / d, U = ½CV² = Q²/(2C)",
+      "explanation": "With dielectric K: C' = K·C.",
+      "subject": "Physics",
+      "chapter": "2. Electrostatic Potential and Capacitance",
+      "className": "Class 12"
+    },
+    {
+      "title": "Drift Velocity & Current",
+      "formula": "I = n·e·A·v_d, v_d = (eE/m)τ",
+      "explanation": "Connects microscopic drift velocity to macroscopic current.",
+      "subject": "Physics",
+      "chapter": "3. Current Electricity",
+      "className": "Class 12"
+    },
+    {
+      "title": "Wheatstone Bridge Balance",
+      "formula": "P / Q = R / S",
+      "explanation": "Zero galvanometer deflection condition.",
+      "subject": "Physics",
+      "chapter": "3. Current Electricity",
+      "className": "Class 12"
+    },
+    {
+      "title": "Biot-Savart & Circular Loop",
+      "formula": "B_center = μ₀I / (2R)",
+      "explanation": "Magnetic field at center of circular coil of N turns: Nμ₀I/(2R).",
+      "subject": "Physics",
+      "chapter": "4. Moving Charges and Magnetism",
+      "className": "Class 12"
+    },
+    {
+      "title": "Force on Moving Charge",
+      "formula": "F = q(v × B) = qvB sinθ",
+      "explanation": "Radius of circular path r = mv/(qB).",
+      "subject": "Physics",
+      "chapter": "4. Moving Charges and Magnetism",
+      "className": "Class 12"
+    },
+    {
+      "title": "Faraday's Law & Motional EMF",
+      "formula": "ε = -dΦ_B / dt, ε_rod = B·l·v",
+      "explanation": "Negative sign represents Lenz's Law opposition.",
+      "subject": "Physics",
+      "chapter": "6. Electromagnetic Induction",
+      "className": "Class 12"
+    },
+    {
+      "title": "LCR Impedance & Resonance",
+      "formula": "Z = √[R² + (X_L - X_C)²], f₀ = 1/(2π√LC)",
+      "explanation": "At resonance X_L = X_C, Z = R and power factor cosφ = 1.",
+      "subject": "Physics",
+      "chapter": "7. Alternating Current",
+      "className": "Class 12"
+    },
+    {
+      "title": "Lens Maker's Formula",
+      "formula": "1/f = (n₂/n₁ - 1)(1/R₁ - 1/R₂)",
+      "explanation": "Crucial for 5-mark board ray optics derivations.",
+      "subject": "Physics",
+      "chapter": "9. Ray Optics and Optical Instruments",
+      "className": "Class 12"
+    },
+    {
+      "title": "Prism Minimum Deviation",
+      "formula": "n = sin[(A + δ_m)/2] / sin(A/2)",
+      "explanation": "Refractive index of prism material.",
+      "subject": "Physics",
+      "chapter": "9. Ray Optics and Optical Instruments",
+      "className": "Class 12"
+    },
+    {
+      "title": "YDSE Fringe Width",
+      "formula": "β = λD / d",
+      "explanation": "Distance between two consecutive bright or dark fringes.",
+      "subject": "Physics",
+      "chapter": "10. Wave Optics",
+      "className": "Class 12"
+    },
+    {
+      "title": "Einstein's Photoelectric Eq",
+      "formula": "K_max = hν - φ₀ = eV₀",
+      "explanation": "φ₀ = hν₀ is the work function of the metal.",
+      "subject": "Physics",
+      "chapter": "11. Dual Nature of Radiation and Matter",
+      "className": "Class 12"
+    },
+    {
+      "title": "de Broglie Wavelength",
+      "formula": "λ = h / p = h / √(2m·qV)",
+      "explanation": "For electron accelerated through V volts: λ ≈ 12.27 / √V Å.",
+      "subject": "Physics",
+      "chapter": "11. Dual Nature of Radiation and Matter",
+      "className": "Class 12"
+    },
+    {
+      "title": "Bohr Radius & Energy",
+      "formula": "r_n = 0.529(n²/Z) Å, E_n = -13.6(Z²/n²) eV",
+      "explanation": "Ground state Hydrogen energy = -13.6 eV.",
+      "subject": "Physics",
+      "chapter": "12. Atoms",
+      "className": "Class 12"
+    },
+    {
+      "title": "Raoult's Law & Colligative",
+      "formula": "ΔT_b = i·K_b·m, π = i·C·R·T",
+      "explanation": "i = van't Hoff factor for association/dissociation.",
+      "subject": "Chemistry",
+      "chapter": "1. Solutions",
+      "className": "Class 12"
+    },
+    {
+      "title": "Nernst Equation (298 K)",
+      "formula": "E_cell = E°_cell - (0.0591 / n) log Q",
+      "explanation": "At equilibrium E_cell = 0 and ΔG° = -nFE°_cell.",
+      "subject": "Chemistry",
+      "chapter": "2. Electrochemistry",
+      "className": "Class 12"
+    },
+    {
+      "title": "Kohlrausch's Law",
+      "formula": "Λ°_m(AxBy) = x·λ°(A⁺) + y·λ°(B⁻)",
+      "explanation": "Used to find degree of dissociation α = Λ_m / Λ°_m.",
+      "subject": "Chemistry",
+      "chapter": "2. Electrochemistry",
+      "className": "Class 12"
+    },
+    {
+      "title": "First Order Rate & Half-Life",
+      "formula": "k = (2.303/t) log([R]₀/[R]), t₁/₂ = 0.693/k",
+      "explanation": "Half-life of 1st order reaction is independent of [R]₀.",
+      "subject": "Chemistry",
+      "chapter": "3. Chemical Kinetics",
+      "className": "Class 12"
+    },
+    {
+      "title": "Arrhenius Equation",
+      "formula": "k = A·e^(-E_a / RT)",
+      "explanation": "log(k₂/k₁) = (E_a / 2.303R)[1/T₁ - 1/T₂].",
+      "subject": "Chemistry",
+      "chapter": "3. Chemical Kinetics",
+      "className": "Class 12"
+    },
+    {
+      "title": "Inverse Trig Identities",
+      "formula": "sin⁻¹x + cos⁻¹x = π/2, tan⁻¹x + tan⁻¹y = tan⁻¹((x+y)/(1-xy))",
+      "explanation": "Valid for xy < 1 and x,y ∈ [-1,1].",
+      "subject": "Mathematics",
+      "chapter": "2. Inverse Trigonometric Functions",
+      "className": "Class 12"
+    },
+    {
+      "title": "Matrix Adjoint & Inverse",
+      "formula": "A⁻¹ = adj(A) / |A|, A·adj(A) = |A|I",
+      "explanation": "Matrix is invertible iff |A| ≠ 0 (non-singular).",
+      "subject": "Mathematics",
+      "chapter": "4. Determinants",
+      "className": "Class 12"
+    },
+    {
+      "title": "Standard Integrals",
+      "formula": "∫ dx/(x²-a²) = (1/2a)ln|(x-a)/(x+a)|",
+      "explanation": "∫ eˣ[f(x)+f'(x)]dx = eˣf(x) + C.",
+      "subject": "Mathematics",
+      "chapter": "7. Integrals",
+      "className": "Class 12"
+    },
+    {
+      "title": "Linear Differential Equation",
+      "formula": "dy/dx + Py = Q ⇒ y·IF = ∫ Q·IF dx + C",
+      "explanation": "Integrating Factor IF = e^(∫ P dx).",
+      "subject": "Mathematics",
+      "chapter": "9. Differential Equations",
+      "className": "Class 12"
+    },
+    {
+      "title": "Shortest Distance (Skew Lines)",
+      "formula": "d = |(a₂ - a₁)·(b₁ × b₂)| / |b₁ × b₂|",
+      "explanation": "Lines are coplanar if numerator is 0.",
+      "subject": "Mathematics",
+      "chapter": "11. Three Dimensional Geometry",
+      "className": "Class 12"
+    },
+    {
+      "title": "Bayes' Theorem",
+      "formula": "P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ) / Σ P(Eⱼ)P(A|Eⱼ)",
+      "explanation": "Posterior probability given event A occurred.",
+      "subject": "Mathematics",
+      "chapter": "13. Probability",
+      "className": "Class 12"
+    }
+  ],
+  "quizzes": [
+    {
+      "question": "If A is a 3x3 matrix and |A| = 5, then |adj(A)| equals:",
+      "options": [
+        "5",
+        "25",
+        "125",
+        "1/5"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Determinants"
+    },
+    {
+      "question": "The principal value of sin⁻¹(-1/2) is:",
+      "options": [
+        "π/6",
+        "-π/6",
+        "π/3",
+        "-π/3"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Inverse Trig"
+    },
+    {
+      "question": "Derivative of e^(sin x) with respect to x is:",
+      "options": [
+        "cos x · e^(sin x)",
+        "sin x · e^(cos x)",
+        "e^(sin x)",
+        "-cos x · e^(sin x)"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Continuity & Diff"
+    },
+    {
+      "question": "∫ dx / (1 + x²) equals:",
+      "options": [
+        "sin⁻¹x + C",
+        "tan⁻¹x + C",
+        "sec⁻¹x + C",
+        "log|1+x²| + C"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Integrals"
+    },
+    {
+      "question": "The order and degree of (d²y/dx²)³ + (dy/dx)² + y = 0 are:",
+      "options": [
+        "Order 2, Degree 3",
+        "Order 3, Degree 2",
+        "Order 2, Degree 2",
+        "Order 1, Degree 3"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Differential Eq"
+    },
+    {
+      "question": "If |a × b| = |a · b|, the angle between vectors a and b is:",
+      "options": [
+        "0°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Vector Algebra"
+    },
+    {
+      "question": "If P(A) = 0.4, P(B) = 0.5 and A, B are independent, then P(A ∩ B) is:",
+      "options": [
+        "0.9",
+        "0.2",
+        "0.1",
+        "0.25"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Probability"
+    },
+    {
+      "question": "SI unit of Electric Flux is:",
+      "options": [
+        "N·m²/C",
+        "N/C",
+        "C/m²",
+        "V/m"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Electrostatics"
+    },
+    {
+      "question": "In an LCR series circuit at resonance, power factor cosφ is:",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "∞"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Alternating Current"
+    },
+    {
+      "question": "Which unit has NO effect of temperature on concentration?",
+      "options": [
+        "Molarity",
+        "Normality",
+        "Molality",
+        "Formality"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Chemistry: Solutions"
+    },
+    {
+      "question": "Unit of rate constant k for a First Order reaction is:",
+      "options": [
+        "mol L⁻¹ s⁻¹",
+        "s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "L² mol⁻² s⁻¹"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Chemistry: Kinetics"
+    }
+  ],
+  "boardQuestions": [],
+  "weightages": []
+}

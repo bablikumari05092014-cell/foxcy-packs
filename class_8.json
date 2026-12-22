@@ -1,0 +1,347 @@
+{
+  "packVersion": "2026.1",
+  "className": "Class 8",
+  "board": "BOTH",
+  "chapters": [
+    {
+      "id": "8_m1",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. A Square and A Cube",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m2",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Power Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m3",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. A Story of Numbers",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m4",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Quadrilaterals",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m5",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Number Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m6",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. We Distribute, Yet Things Multiply",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m7",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Proportional Reasoning-1",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m8",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Fractions in Disguise",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m9",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. The Baudhayana-Pythagoras Theorem",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m10",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Proportional Reasoning-2",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m11",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. Exploring Some Geometric Themes",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m12",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Tales by Dots and Lines",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m13",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Algebra Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_m14",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Area",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "8_s1",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. Exploring the Investigative World of Science",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s2",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. The Invisible Living World: Beyond Our Naked Eye",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s3",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Health: The Ultimate Treasure",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s4",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. Electricity: Magnetic and Heating Effects",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s5",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "5. Exploring Forces",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s6",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. Pressure, Winds, Storms, and Cyclones",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s7",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Particulate Nature of Matter",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s8",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. Nature of Matter: Elements, Compounds, and Mixtures",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s9",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. The Amazing World of Solutes, Solvents, and Solutions",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s10",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Light: Mirrors and Lenses",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s11",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. Keeping Time with the Skies",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s12",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. How Nature Works in Harmony",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_s13",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "13. Our Home: Earth, a Unique Life Sustaining Planet",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "8_ss1",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "1. Natural Resources and Their Use",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss2",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "2. Reshaping India's Political Map",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss3",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "3. The Rise of the Marathas",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss4",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "4. The Colonial Era in India",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss5",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "5. Universal Franchise and India's Electoral System",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss6",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "6. The Parliamentary System: Legislature and Executive",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss7",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "7. Factors of Production",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss8",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "8. World Geography: Some Glimpses",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss9",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "9. India's Long Road to Independence",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss10",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "10. A Journey Through Indian Architecture",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss11",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "11. The Role of the Judiciary in Our Society",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss12",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "12. Citizenship: Rights and Duties",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss13",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "13. Dynamics of Population",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss14",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "14. India's Urban Landscape",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "8_ss15",
+      "className": "Class 8",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "15. Cultural Currents: 13th to 17th Centuries",
+      "weightageNote": "Exploring Society: India and Beyond"
+    }
+  ],
+  "formulas": [],
+  "quizzes": [],
+  "boardQuestions": [],
+  "weightages": []
+}

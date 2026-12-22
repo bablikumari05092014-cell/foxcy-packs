@@ -1,0 +1,597 @@
+{
+  "packVersion": "2026.1",
+  "className": "Class 10",
+  "board": "BOTH",
+  "chapters": [
+    {
+      "id": "10_m1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Real Numbers",
+      "weightageNote": "Euclid's Lemma (BSEB) & Fundamental Theorem of Arithmetic"
+    },
+    {
+      "id": "10_m2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Polynomials",
+      "weightageNote": "Zeroes of a Polynomial & Coefficient Relationship"
+    },
+    {
+      "id": "10_m3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. Pair of Linear Equations in Two Variables",
+      "weightageNote": "Graphical, Substitution & Elimination Methods"
+    },
+    {
+      "id": "10_m4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Quadratic Equations",
+      "weightageNote": "Factorisation, Quadratic Formula & Discriminant"
+    },
+    {
+      "id": "10_m5",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Arithmetic Progressions",
+      "weightageNote": "nth Term & Sum of First n Terms"
+    },
+    {
+      "id": "10_m6",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Triangles",
+      "weightageNote": "Thales / BPT Theorem & Similarity Criteria"
+    },
+    {
+      "id": "10_m7",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Coordinate Geometry",
+      "weightageNote": "Distance Formula & Section Formula"
+    },
+    {
+      "id": "10_m8",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Introduction to Trigonometry",
+      "weightageNote": "Trig Ratios & Fundamental Identities"
+    },
+    {
+      "id": "10_m9",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Some Applications of Trigonometry",
+      "weightageNote": "Heights, Distances & Angles of Elevation/Depression"
+    },
+    {
+      "id": "10_m10",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Circles",
+      "weightageNote": "Tangents to a Circle & Perpendicularity Theorem"
+    },
+    {
+      "id": "10_m11",
+      "className": "Class 10",
+      "board": "Bihar Board",
+      "subject": "Mathematics",
+      "chapterName": "11. Constructions (Rachnayein)",
+      "weightageNote": "Line Division & Tangent Construction (BSEB)"
+    },
+    {
+      "id": "10_m12",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Areas Related to Circles",
+      "weightageNote": "Area of Sector & Segment of a Circle"
+    },
+    {
+      "id": "10_m13",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Surface Areas and Volumes",
+      "weightageNote": "Combinations of Solids: Cone, Cylinder, Sphere"
+    },
+    {
+      "id": "10_m14",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Statistics",
+      "weightageNote": "Mean (Direct/Assumed), Median & Mode of Grouped Data"
+    },
+    {
+      "id": "10_m15",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "15. Probability",
+      "weightageNote": "Classical Definition & Complementary Events"
+    },
+    {
+      "id": "10_s1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. Chemical Reactions and Equations",
+      "weightageNote": "Balancing, Combination, Decomposition & Redox"
+    },
+    {
+      "id": "10_s2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. Acids, Bases and Salts",
+      "weightageNote": "pH Scale, Baking Soda, Washing Soda & POP"
+    },
+    {
+      "id": "10_s3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Metals and Non-metals",
+      "weightageNote": "Reactivity Series, Ionic Bonding & Metallurgy"
+    },
+    {
+      "id": "10_s4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. Carbon and its Compounds",
+      "weightageNote": "Covalent Bonding, Homologous Series, Ethanol & Ethanoic Acid"
+    },
+    {
+      "id": "10_s5",
+      "className": "Class 10",
+      "board": "Bihar Board",
+      "subject": "Science",
+      "chapterName": "5. Periodic Classification of Elements",
+      "weightageNote": "Mendeleev & Modern Periodic Table (BSEB)"
+    },
+    {
+      "id": "10_s6",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. Life Processes",
+      "weightageNote": "Nutrition, Respiration, Transportation & Excretion"
+    },
+    {
+      "id": "10_s7",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Control and Coordination",
+      "weightageNote": "Nervous System, Reflex Arc & Plant/Animal Hormones"
+    },
+    {
+      "id": "10_s8",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. How do Organisms Reproduce?",
+      "weightageNote": "Asexual Modes, Flower Structure & Human Reproduction"
+    },
+    {
+      "id": "10_s9",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. Heredity",
+      "weightageNote": "Mendel's Laws of Inheritance & Sex Determination"
+    },
+    {
+      "id": "10_s10",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Light – Reflection and Refraction",
+      "weightageNote": "Mirror/Lens Formula, Magnification & Snell's Law"
+    },
+    {
+      "id": "10_s11",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. The Human Eye and the Colourful World",
+      "weightageNote": "Myopia, Hypermetropia, Prism Dispersion & Scattering"
+    },
+    {
+      "id": "10_s12",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. Electricity",
+      "weightageNote": "Ohm's Law, Series/Parallel Resistors & Joule's Heating"
+    },
+    {
+      "id": "10_s13",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "13. Magnetic Effects of Electric Current",
+      "weightageNote": "Right-Hand Thumb Rule, Solenoid & Domestic Circuits"
+    },
+    {
+      "id": "10_s14",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "14. Our Environment",
+      "weightageNote": "Ecosystem, Food Chains, 10% Law & Ozone Depletion"
+    },
+    {
+      "id": "10_h1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "1. The Rise of Nationalism in Europe",
+      "weightageNote": "French Revolution, Unification of Germany & Italy"
+    },
+    {
+      "id": "10_h2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "2. Nationalism in India",
+      "weightageNote": "Non-Cooperation, Civil Disobedience & Dandi March"
+    },
+    {
+      "id": "10_h3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "3. The Making of a Global World",
+      "weightageNote": "Silk Routes, Bretton Woods & Globalization"
+    },
+    {
+      "id": "10_h4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "4. The Age of Industrialisation",
+      "weightageNote": "Proto-Industrialisation & Indian Textile Factories"
+    },
+    {
+      "id": "10_h5",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (History)",
+      "chapterName": "5. Print Culture and the Modern World",
+      "weightageNote": "Gutenberg Press & Print Reform in India"
+    },
+    {
+      "id": "10_g1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "1. Resources and Development",
+      "weightageNote": "Resource Planning, Soil Types & Conservation"
+    },
+    {
+      "id": "10_g2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "2. Forest and Wildlife Resources",
+      "weightageNote": "Biodiversity, Project Tiger & Community Conservation"
+    },
+    {
+      "id": "10_g3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "3. Water Resources",
+      "weightageNote": "Multi-Purpose River Projects & Rainwater Harvesting"
+    },
+    {
+      "id": "10_g4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "4. Agriculture",
+      "weightageNote": "Cropping Seasons (Rabi, Kharif, Zaid) & Major Crops"
+    },
+    {
+      "id": "10_g5",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "5. Minerals and Energy Resources",
+      "weightageNote": "Coal, Petroleum, Non-Conventional Energy"
+    },
+    {
+      "id": "10_g6",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "6. Manufacturing Industries",
+      "weightageNote": "Agro & Mineral Based Industries, Pollution Control"
+    },
+    {
+      "id": "10_g7",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Geography)",
+      "chapterName": "7. Lifelines of National Economy",
+      "weightageNote": "Roadways, Railways, Waterways & Communication"
+    },
+    {
+      "id": "10_c1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "1. Power Sharing",
+      "weightageNote": "Belgium & Sri Lanka Models, Forms of Power Sharing"
+    },
+    {
+      "id": "10_c2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "2. Federalism",
+      "weightageNote": "Three Lists, Decentralisation & Panchayati Raj"
+    },
+    {
+      "id": "10_c3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "3. Gender, Religion and Caste",
+      "weightageNote": "Secularism, Women's Representation & Social Divisions"
+    },
+    {
+      "id": "10_c4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "4. Political Parties",
+      "weightageNote": "National & State Parties, Electoral Reforms"
+    },
+    {
+      "id": "10_c5",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Civics)",
+      "chapterName": "5. Outcomes of Democracy",
+      "weightageNote": "Accountability, Economic Growth & Dignity"
+    },
+    {
+      "id": "10_e1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Economics)",
+      "chapterName": "1. Development",
+      "weightageNote": "Per Capita Income, HDI & Sustainability"
+    },
+    {
+      "id": "10_e2",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Economics)",
+      "chapterName": "2. Sectors of the Indian Economy",
+      "weightageNote": "Primary, Secondary, Tertiary & Organised/Unorganised"
+    },
+    {
+      "id": "10_e3",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Economics)",
+      "chapterName": "3. Money and Credit",
+      "weightageNote": "Formal vs Informal Credit, SHGs & RBI"
+    },
+    {
+      "id": "10_e4",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Social Science (Economics)",
+      "chapterName": "4. Globalisation and the Indian Economy",
+      "weightageNote": "MNCs, WTO & Liberalisation"
+    },
+    {
+      "id": "10_en1",
+      "className": "Class 10",
+      "board": "CBSE",
+      "subject": "English",
+      "chapterName": "First Flight (Prose & Poetry)",
+      "weightageNote": "A Letter to God, Mandela, Anne Frank, Dust of Snow"
+    },
+    {
+      "id": "10_en2",
+      "className": "Class 10",
+      "board": "CBSE",
+      "subject": "English",
+      "chapterName": "Footprints Without Feet",
+      "weightageNote": "Triumph of Surgery, Thief's Story, Bholi, Necklace"
+    },
+    {
+      "id": "10_en_b",
+      "className": "Class 10",
+      "board": "Bihar Board",
+      "subject": "English (Panorama-2)",
+      "chapterName": "Prose, Poetry & Reader (BSEB)",
+      "weightageNote": "The Pace for Living, Me and the Ecology Bit, Gillu"
+    },
+    {
+      "id": "10_hi_c",
+      "className": "Class 10",
+      "board": "CBSE",
+      "subject": "Hindi",
+      "chapterName": "Kshitij-2 & Kritika-2",
+      "weightageNote": "Surdas, Tulsidas, Netaji ka Chashma, Mata ka Aanchal"
+    },
+    {
+      "id": "10_hi_b",
+      "className": "Class 10",
+      "board": "Bihar Board",
+      "subject": "Hindi (Godhuli-2)",
+      "chapterName": "गद्य, काव्य एवं वर्णिका (BSEB)",
+      "weightageNote": "श्रम विभाजन, विष के दाँत, भारत से हम क्या सीखें, दही वाली मंगम्मा"
+    }
+  ],
+  "formulas": [
+    {
+      "title": "Quadratic Formula & Roots",
+      "formula": "x = [-b ± √(b² - 4ac)] / 2a",
+      "explanation": "D = b² - 4ac > 0 (real distinct), D = 0 (equal).",
+      "subject": "Mathematics",
+      "chapter": "4. Quadratic Equations",
+      "className": "Class 10"
+    },
+    {
+      "title": "AP nth Term & Sum",
+      "formula": "a_n = a + (n-1)d, S_n = (n/2)[2a + (n-1)d]",
+      "explanation": "Sum using last term l: S_n = (n/2)(a + l).",
+      "subject": "Mathematics",
+      "chapter": "5. Arithmetic Progressions",
+      "className": "Class 10"
+    },
+    {
+      "title": "Distance & Section Formula",
+      "formula": "d = √[(x₂-x₁)² + (y₂-y₁)²]",
+      "explanation": "Section: ((m₁x₂+m₂x₁)/(m₁+m₂), (m₁y₂+m₂y₁)/(m₁+m₂)).",
+      "subject": "Mathematics",
+      "chapter": "7. Coordinate Geometry",
+      "className": "Class 10"
+    },
+    {
+      "title": "Trigonometric Identities",
+      "formula": "sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ, 1 + cot²θ = cosec²θ",
+      "explanation": "sin(90°-θ) = cosθ.",
+      "subject": "Mathematics",
+      "chapter": "8. Introduction to Trigonometry",
+      "className": "Class 10"
+    },
+    {
+      "title": "Mirror & Lens Formula",
+      "formula": "1/f = 1/v + 1/u (Mirror), 1/f = 1/v - 1/u (Lens)",
+      "explanation": "Power P = 1/f(m) in Dioptres (D).",
+      "subject": "Science",
+      "chapter": "10. Light – Reflection and Refraction",
+      "className": "Class 10"
+    },
+    {
+      "title": "Ohm's Law & Power",
+      "formula": "V = IR, P = VI = I²R = V²/R, H = I²Rt",
+      "explanation": "1 kWh = 3.6 × 10⁶ Joules.",
+      "subject": "Science",
+      "chapter": "12. Electricity",
+      "className": "Class 10"
+    }
+  ],
+  "quizzes": [
+    {
+      "question": "HCF(96, 404) × LCM(96, 404) equals:",
+      "options": [
+        "96 × 404",
+        "96 + 404",
+        "404 / 96",
+        "4"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Real Numbers"
+    },
+    {
+      "question": "If discriminant D = b² - 4ac = 0, the quadratic equation has:",
+      "options": [
+        "No real roots",
+        "Two distinct real roots",
+        "Two equal real roots",
+        "Infinite roots"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Quadratic Eq"
+    },
+    {
+      "question": "10th term of the AP: 2, 7, 12, ... is:",
+      "options": [
+        "45",
+        "47",
+        "49",
+        "52"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Arithmetic Prog"
+    },
+    {
+      "question": "Distance of point P(3, 4) from the origin (0, 0) is:",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Coordinate Geo"
+    },
+    {
+      "question": "Value of 9 sec²A - 9 tan²A is:",
+      "options": [
+        "1",
+        "9",
+        "8",
+        "0"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Trigonometry"
+    },
+    {
+      "question": "Probability of a sure (certain) event is always:",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "-1"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Probability"
+    },
+    {
+      "question": "pH of pure neutral water at 25°C is:",
+      "options": [
+        "0",
+        "5",
+        "7",
+        "14"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 10",
+      "chapter": "Science: Acids & Bases"
+    },
+    {
+      "question": "SI unit of Power of a Lens is:",
+      "options": [
+        "Watt",
+        "Dioptre",
+        "Joule",
+        "Tesla"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 10",
+      "chapter": "Science: Light"
+    }
+  ],
+  "boardQuestions": [],
+  "weightages": []
+}

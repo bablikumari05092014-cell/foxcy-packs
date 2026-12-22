@@ -1,0 +1,299 @@
+{
+  "packVersion": "2026.1",
+  "className": "Class 6",
+  "board": "BOTH",
+  "chapters": [
+    {
+      "id": "6_m1",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Patterns in Mathematics",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m2",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Lines and Angles",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m3",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. Number Play",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m4",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Data Handling and Presentation",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m5",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Prime Time",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m6",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Perimeter and Area",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m7",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Fractions",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m8",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Playing with Constructions",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m9",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Symmetry",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_m10",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. The Other Side of Zero",
+      "weightageNote": "Ganita Prakash"
+    },
+    {
+      "id": "6_s1",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. The Wonderful World of Science",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s2",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. Diversity in the Living World",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s3",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Mindful Eating: A Path to a Healthy Body",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s4",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. Exploring Magnets",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s5",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "5. Measurement of Length and Motion",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s6",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. Materials Around Us",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s7",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Temperature and its Measurement",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s8",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. A Journey through States of Water",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s9",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. Methods of Separation in Everyday Life",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s10",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Living Creatures: Exploring their Characteristics",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s11",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. Nature's Treasures",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_s12",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. Beyond Earth",
+      "weightageNote": "Curiosity"
+    },
+    {
+      "id": "6_ss1",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "1. Locating Places on the Earth",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss2",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "2. Oceans and Continents",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss3",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "3. Landforms and Life",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss4",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "4. Timeline and Sources of History",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss5",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "5. India, That Is Bharat",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss6",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "6. The Beginnings of Indian Civilisation",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss7",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "7. India's Cultural Roots",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss8",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "8. Unity in Diversity, or 'Many in the One'",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss9",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "9. Family and Community",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss10",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "10. Grassroots Democracy - Part 1: Governance",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss11",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "11. Grassroots Democracy - Part 2: Local Government in Rural Areas",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss12",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "12. Grassroots Democracy - Part 3: Local Government in Urban Areas",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss13",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "13. The Value of Work",
+      "weightageNote": "Exploring Society: India and Beyond"
+    },
+    {
+      "id": "6_ss14",
+      "className": "Class 6",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "14. Economic Activities Around Us",
+      "weightageNote": "Exploring Society: India and Beyond"
+    }
+  ],
+  "formulas": [],
+  "quizzes": [],
+  "boardQuestions": [],
+  "weightages": []
+}

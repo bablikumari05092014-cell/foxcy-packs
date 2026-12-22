@@ -1,0 +1,347 @@
+{
+  "packVersion": "2026.1",
+  "className": "Class 9",
+  "board": "BOTH",
+  "chapters": [
+    {
+      "id": "9_m1",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Orienting Yourself: The Use of Coordinates",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m2",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Introduction to Linear Polynomials",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m3",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. The World of Numbers",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m4",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Exploring Algebraic Identities",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m5",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. I'm Up and Down, and Round and Round",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m6",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Measuring Space: Perimeter and Area",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m7",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. The Mathematics of Maybe: Introduction to Probability",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m8",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Predicting What Comes Next: Exploring Sequences and Progressions",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m9",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Propositions and their Converses",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m10",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. How Quantities Combine: Understanding Data",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m11",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. The World of Algorithms",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m12",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Quadrilaterals",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m13",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Two Variables, One Line",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_m14",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Math of Space: Surface Area and Volume",
+      "weightageNote": "Ganita Manjari"
+    },
+    {
+      "id": "9_s1",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "1. Exploration: Entering the World of Secondary Science",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s2",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "2. Cell: The Building Block of Life",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s3",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "3. Tissues in Action",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s4",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "4. Describing Motion Around Us",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s5",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "5. Exploring Mixtures and their Separation",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s6",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "6. How Forces Affect Motion",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s7",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "7. Work, Energy, and Simple Machines",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s8",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "8. Journey Inside the Atom",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s9",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "9. Atomic Foundations of Matter",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s10",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "10. Sound Waves: Characteristics and Applications",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s11",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "11. Reproduction: How Life Continues",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s12",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "12. Patterns in Life: Diversity and Classification",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_s13",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapterName": "13. Earth as a System: Energy, Matter, and Life",
+      "weightageNote": "Exploration"
+    },
+    {
+      "id": "9_ss1",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "1. Understanding Social Science",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss2",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "2. Shaping of the Earth's Surface",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss3",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "3. Atmosphere and Climate",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss4",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "4. Early Humans and Beginning of Civilisation",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss5",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "5. State and Society up to 1000 CE",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss6",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "6. Democracy",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss7",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "7. Elections",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss8",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "8. Building Blocks in Economics: The Problem of Choice",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss9",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "9. The Price Puzzle: What Drives the Market",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss10",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "10. Oceans and Life",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss11",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "11. Life on Earth",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss12",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "12. Resistance and Resilience (1000-1700 CE)",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss13",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "13. Governance and Public Policy",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss14",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "14. Managing Your Personal Finances",
+      "weightageNote": "Understanding Society: India and Beyond"
+    },
+    {
+      "id": "9_ss15",
+      "className": "Class 9",
+      "board": "BOTH",
+      "subject": "Social Science",
+      "chapterName": "15. From Ideas to Startups",
+      "weightageNote": "Understanding Society: India and Beyond"
+    }
+  ],
+  "formulas": [],
+  "quizzes": [],
+  "boardQuestions": [],
+  "weightages": []
+}

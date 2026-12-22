@@ -1,0 +1,459 @@
+{
+  "packVersion": "2026.1",
+  "className": "Class 11",
+  "board": "BOTH",
+  "chapters": [
+    {
+      "id": "11_p1",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "1. Units and Measurements",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p2",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "2. Motion in a Straight Line",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p3",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "3. Motion in a Plane",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p4",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "4. Laws of Motion",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p5",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "5. Work, Energy and Power",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p6",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "6. System of Particles and Rotational Motion",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p7",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "7. Gravitation",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p8",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "8. Mechanical Properties of Solids",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p9",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "9. Mechanical Properties of Fluids",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p10",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "10. Thermal Properties of Matter",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p11",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "11. Thermodynamics",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p12",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "12. Kinetic Theory",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p13",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "13. Oscillations",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_p14",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapterName": "14. Waves",
+      "weightageNote": "NCERT Physics (Class 11)"
+    },
+    {
+      "id": "11_c1",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "1. Some Basic Concepts of Chemistry",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c2",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "2. Structure of Atom",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c3",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "3. Classification of Elements and Periodicity in Properties",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c4",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "4. Chemical Bonding and Molecular Structure",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c5",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "5. Thermodynamics",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c6",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "6. Equilibrium",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c7",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "7. Redox Reactions",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c8",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "8. Organic Chemistry: Some Basic Principles and Techniques",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_c9",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapterName": "9. Hydrocarbons",
+      "weightageNote": "NCERT Chemistry (Class 11)"
+    },
+    {
+      "id": "11_m1",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "1. Sets",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m2",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "2. Relations and Functions",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m3",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "3. Trigonometric Functions",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m4",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "4. Complex Numbers and Quadratic Equations",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m5",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "5. Linear Inequalities",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m6",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "6. Permutations and Combinations",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m7",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "7. Binomial Theorem",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m8",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "8. Sequences and Series",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m9",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "9. Straight Lines",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m10",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "10. Conic Sections",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m11",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "11. Introduction to Three Dimensional Geometry",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m12",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "12. Limits and Derivatives",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m13",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "13. Statistics",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_m14",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapterName": "14. Probability",
+      "weightageNote": "NCERT Mathematics (Class 11)"
+    },
+    {
+      "id": "11_b1",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "1. The Living World",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b2",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "2. Biological Classification",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b3",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "3. Plant Kingdom",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b4",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "4. Animal Kingdom",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b5",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "5. Morphology of Flowering Plants",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b6",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "6. Anatomy of Flowering Plants",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b7",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "7. Structural Organisation in Animals",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b8",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "8. Cell: The Unit of Life",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b9",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "9. Biomolecules",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b10",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "10. Cell Cycle and Cell Division",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b11",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "11. Photosynthesis in Higher Plants",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b12",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "12. Respiration in Plants",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b13",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "13. Plant Growth and Development",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b14",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "14. Breathing and Exchange of Gases",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b15",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "15. Body Fluids and Circulation",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b16",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "16. Excretory Products and their Elimination",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b17",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "17. Locomotion and Movement",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b18",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "18. Neural Control and Coordination",
+      "weightageNote": "NCERT Biology (Class 11)"
+    },
+    {
+      "id": "11_b19",
+      "className": "Class 11",
+      "board": "BOTH",
+      "subject": "Biology",
+      "chapterName": "19. Chemical Coordination and Integration",
+      "weightageNote": "NCERT Biology (Class 11)"
+    }
+  ],
+  "formulas": [],
+  "quizzes": [],
+  "boardQuestions": [],
+  "weightages": []
+}

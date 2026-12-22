@@ -1,0 +1,189 @@
+{
+  "packVersion": "2026.1",
+  "description": "Foxcy Board Test Bank — Append 1m (mcq), 2m (short), 5m (long) questions per chapter here. Works with 'Sync Online', 'Import .json', and 'Paste JSON'.",
+  "weightages": [
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "1. Relations and Functions",
+      "weightageMarks": 8
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "7. Integrals",
+      "weightageMarks": 12
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "13. Probability",
+      "weightageMarks": 8
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "weightageMarks": 8
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "9. Ray Optics and Optical Instruments",
+      "weightageMarks": 10
+    },
+    {
+      "className": "Class 10",
+      "subject": "Mathematics",
+      "chapter": "4. Quadratic Equations",
+      "weightageMarks": 6
+    },
+    {
+      "className": "Class 10",
+      "subject": "Mathematics",
+      "chapter": "8. Introduction to Trigonometry",
+      "weightageMarks": 8
+    },
+    {
+      "className": "Class 10",
+      "subject": "Science",
+      "chapter": "10. Light – Reflection and Refraction",
+      "weightageMarks": 10
+    },
+    {
+      "className": "Class 10",
+      "subject": "Science",
+      "chapter": "12. Electricity",
+      "weightageMarks": 7
+    }
+  ],
+  "boardQuestions": [
+    {
+      "id": "bq_12m_mcq_1",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "Mathematics",
+      "chapter": "1. Relations and Functions",
+      "type": "mcq",
+      "marks": 1,
+      "question": "If set A has 3 elements, the total number of equivalence relations on A is:",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "9"
+      ],
+      "correctIndex": 1,
+      "answer": "Bell number B3 = 5 equivalence relations."
+    },
+    {
+      "id": "bq_12m_mcq_2",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "Mathematics",
+      "chapter": "7. Integrals",
+      "type": "mcq",
+      "marks": 1,
+      "question": "The value of ∫ (1 / (1 + x²)) dx from 0 to 1 is:",
+      "options": [
+        "π/2",
+        "π/4",
+        "π/3",
+        "π"
+      ],
+      "correctIndex": 1,
+      "answer": "[tan⁻¹x] from 0 to 1 = π/4 − 0 = π/4."
+    },
+    {
+      "id": "bq_12m_short_1",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "Mathematics",
+      "chapter": "7. Integrals",
+      "type": "short",
+      "marks": 2,
+      "question": "Evaluate ∫ x·e^x dx using integration by parts.",
+      "answer": "u = x, dv = e^x dx (1m) ⇒ x·e^x − ∫ e^x dx = e^x(x − 1) + C (1m)."
+    },
+    {
+      "id": "bq_12m_long_1",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "Mathematics",
+      "chapter": "1. Relations and Functions",
+      "type": "long",
+      "marks": 5,
+      "question": "Show that the relation R on Z defined by R = {(a, b) : 2 divides (a − b)} is an equivalence relation. Also find the equivalence class [0].",
+      "answer": "Reflexive (1m) + Symmetric (1.5m) + Transitive (1.5m) + [0] = set of all even integers (1m)."
+    },
+    {
+      "id": "bq_12p_mcq_1",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "type": "mcq",
+      "marks": 1,
+      "question": "SI unit of electric flux is:",
+      "options": [
+        "N·m²/C",
+        "N/C",
+        "V/m",
+        "C/m²"
+      ],
+      "correctIndex": 0,
+      "answer": "Φ = E·A ⇒ (N/C)·m² = N·m²/C."
+    },
+    {
+      "id": "bq_12p_short_1",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "type": "short",
+      "marks": 2,
+      "question": "State Gauss's Law in electrostatics and write its mathematical expression.",
+      "answer": "Statement (1m): total flux through closed surface = q_enclosed/ε₀; Formula (1m): ∮ E·dA = q_in / ε₀."
+    },
+    {
+      "id": "bq_12p_long_1",
+      "className": "Class 12",
+      "board": "CBSE",
+      "subject": "Physics",
+      "chapter": "9. Ray Optics and Optical Instruments",
+      "type": "long",
+      "marks": 5,
+      "question": "Derive the Lens Maker's Formula for a thin convex lens of refractive index n₂ placed in a medium of refractive index n₁.",
+      "answer": "Ray diagram (1m) + refraction at both spherical surfaces (3m) + final formula 1/f = (n₂/n₁ − 1)(1/R₁ − 1/R₂) (1m)."
+    },
+    {
+      "id": "bq_10m_mcq_1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "8. Introduction to Trigonometry",
+      "type": "mcq",
+      "marks": 1,
+      "question": "The value of 9 sec²A − 9 tan²A is:",
+      "options": [
+        "0",
+        "1",
+        "8",
+        "9"
+      ],
+      "correctIndex": 3,
+      "answer": "9(sec²A − tan²A) = 9(1) = 9."
+    },
+    {
+      "id": "bq_10s_short_1",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapter": "12. Electricity",
+      "type": "short",
+      "marks": 2,
+      "question": "State Ohm's Law and draw the shape of its V–I graph for an ohmic conductor.",
+      "answer": "Statement V = IR at constant temp (1m) + straight line through origin (1m)."
+    }
+  ]
+}
