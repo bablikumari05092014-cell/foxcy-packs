@@ -1,18 +1,78 @@
 {
-  "packVersion": "2026.1",
-  "description": "Foxcy Board Test Bank — Append 1m (mcq), 2m (short), 5m (long) questions per chapter here. Works with 'Sync Online', 'Import .json', and 'Paste JSON'.",
+  "packVersion": "2026.2",
+  "description": "Foxcy PYQ-Style Board Test Bank (Class 10 & 12) with formulas, MCQs, 2m short, 5m long, and chapter weightages.",
   "weightages": [
     {
       "className": "Class 12",
       "subject": "Mathematics",
       "chapter": "1. Relations and Functions",
+      "weightageMarks": 4
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "2. Inverse Trigonometric Functions",
+      "weightageMarks": 4
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "3. Matrices",
+      "weightageMarks": 5
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "4. Determinants",
+      "weightageMarks": 5
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "5. Continuity and Differentiability",
       "weightageMarks": 8
     },
     {
       "className": "Class 12",
       "subject": "Mathematics",
+      "chapter": "6. Application of Derivatives",
+      "weightageMarks": 6
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
       "chapter": "7. Integrals",
-      "weightageMarks": 12
+      "weightageMarks": 9
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "8. Application of Integrals",
+      "weightageMarks": 6
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "9. Differential Equations",
+      "weightageMarks": 6
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "10. Vector Algebra",
+      "weightageMarks": 7
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "11. Three Dimensional Geometry",
+      "weightageMarks": 7
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "12. Linear Programming",
+      "weightageMarks": 5
     },
     {
       "className": "Class 12",
@@ -24,13 +84,109 @@
       "className": "Class 12",
       "subject": "Physics",
       "chapter": "1. Electric Charges and Fields",
-      "weightageMarks": 8
+      "weightageMarks": 5
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "2. Electrostatic Potential and Capacitance",
+      "weightageMarks": 5
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "3. Current Electricity",
+      "weightageMarks": 6
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "4. Moving Charges and Magnetism",
+      "weightageMarks": 5
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "5. Magnetism and Matter",
+      "weightageMarks": 3
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "6. Electromagnetic Induction",
+      "weightageMarks": 4
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "7. Alternating Current",
+      "weightageMarks": 5
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "8. Electromagnetic Waves",
+      "weightageMarks": 3
     },
     {
       "className": "Class 12",
       "subject": "Physics",
       "chapter": "9. Ray Optics and Optical Instruments",
-      "weightageMarks": 10
+      "weightageMarks": 9
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "10. Wave Optics",
+      "weightageMarks": 6
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "11. Dual Nature of Radiation and Matter",
+      "weightageMarks": 4
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "12. Atoms",
+      "weightageMarks": 3
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "13. Nuclei",
+      "weightageMarks": 3
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "14. Semiconductor Electronics",
+      "weightageMarks": 7
+    },
+    {
+      "className": "Class 12",
+      "subject": "Chemistry",
+      "chapter": "1. Solutions",
+      "weightageMarks": 7
+    },
+    {
+      "className": "Class 12",
+      "subject": "Chemistry",
+      "chapter": "2. Electrochemistry",
+      "weightageMarks": 9
+    },
+    {
+      "className": "Class 12",
+      "subject": "Chemistry",
+      "chapter": "3. Chemical Kinetics",
+      "weightageMarks": 7
+    },
+    {
+      "className": "Class 10",
+      "subject": "Mathematics",
+      "chapter": "1. Real Numbers",
+      "weightageMarks": 6
     },
     {
       "className": "Class 10",
@@ -48,7 +204,7 @@
       "className": "Class 10",
       "subject": "Science",
       "chapter": "10. Light – Reflection and Refraction",
-      "weightageMarks": 10
+      "weightageMarks": 7
     },
     {
       "className": "Class 10",
@@ -57,34 +213,363 @@
       "weightageMarks": 7
     }
   ],
-  "boardQuestions": [
+  "formulas": [
     {
-      "id": "bq_12m_mcq_1",
       "className": "Class 12",
-      "board": "CBSE",
       "subject": "Mathematics",
       "chapter": "1. Relations and Functions",
-      "type": "mcq",
-      "marks": 1,
-      "question": "If set A has 3 elements, the total number of equivalence relations on A is:",
-      "options": [
-        "3",
-        "5",
-        "6",
-        "9"
-      ],
-      "correctIndex": 1,
-      "answer": "Bell number B3 = 5 equivalence relations."
+      "title": "Total equivalence relations on a 3-element set",
+      "formula": "B₃ = 5",
+      "explanation": "For set size n: 1→1, 2→2, 3→5, 4→15."
     },
     {
-      "id": "bq_12m_mcq_2",
       "className": "Class 12",
-      "board": "CBSE",
+      "subject": "Mathematics",
+      "chapter": "2. Inverse Trigonometric Functions",
+      "title": "Principal value range of sin⁻¹x and tan⁻¹x",
+      "formula": "sin⁻¹x ∈ [-π/2, π/2], tan⁻¹x ∈ (-π/2, π/2)",
+      "explanation": "cos⁻¹x ∈ [0, π]."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "3. Matrices",
+      "title": "Symmetric & Skew-Symmetric decomposition",
+      "formula": "A = ½(A + Aᵀ) + ½(A − Aᵀ)",
+      "explanation": "First part symmetric, second skew-symmetric."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "4. Determinants",
+      "title": "Determinant of Adjoint of n×n matrix",
+      "formula": "|adj(A)| = |A|^(n−1)",
+      "explanation": "Also |kA| = kⁿ |A|."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "5. Continuity and Differentiability",
+      "title": "Chain Rule & Parametric Derivative",
+      "formula": "dy/dx = (dy/dt) / (dx/dt)",
+      "explanation": "Second derivative: d²y/dx² = d/dt(dy/dx) ÷ (dx/dt)."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "6. Application of Derivatives",
+      "title": "Increasing/Decreasing & Maxima/Minima test",
+      "formula": "f'(x) > 0 ⇒ increasing; f''(c) < 0 ⇒ local max",
+      "explanation": "Critical points satisfy f'(x) = 0."
+    },
+    {
+      "className": "Class 12",
       "subject": "Mathematics",
       "chapter": "7. Integrals",
-      "type": "mcq",
-      "marks": 1,
-      "question": "The value of ∫ (1 / (1 + x²)) dx from 0 to 1 is:",
+      "title": "Integration by Parts (ILATE)",
+      "formula": "∫ u·v dx = u∫v dx − ∫(u'∫v dx) dx",
+      "explanation": "Also ∫ eˣ[f(x)+f'(x)] dx = eˣf(x) + C."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "8. Application of Integrals",
+      "title": "Area under curve",
+      "formula": "A = ∫ₐᵇ |y| dx",
+      "explanation": "Use symmetry for circles and ellipses."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "9. Differential Equations",
+      "title": "Linear Differential Equation",
+      "formula": "dy/dx + Py = Q ⇒ y·IF = ∫Q·IF dx + C",
+      "explanation": "Integrating Factor IF = e^(∫P dx)."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "10. Vector Algebra",
+      "title": "Dot & Cross Product",
+      "formula": "a·b = |a||b|cosθ, |a×b| = |a||b|sinθ",
+      "explanation": "Projection of a on b = (a·b)/|b|."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "11. Three Dimensional Geometry",
+      "title": "Shortest Distance between Skew Lines",
+      "formula": "d = |(a₂−a₁)·(b₁×b₂)| / |b₁×b₂|",
+      "explanation": "Lines intersect if shortest distance = 0."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "12. Linear Programming",
+      "title": "Corner Point Method",
+      "formula": "Max/Min of Z = ax + by occurs at corner points",
+      "explanation": "For unbounded region, verify half-plane inequality."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Mathematics",
+      "chapter": "13. Probability",
+      "title": "Bayes' Theorem",
+      "formula": "P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ) / Σ P(Eⱼ)P(A|Eⱼ)",
+      "explanation": "Also P(A∩B) = P(A)P(B) for independent events."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "title": "Gauss's Law",
+      "formula": "∮ E·dA = q_in / ε₀",
+      "explanation": "ε₀ = 8.854 × 10⁻¹² C²N⁻¹m⁻²."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "2. Electrostatic Potential and Capacitance",
+      "title": "Parallel Plate Capacitor",
+      "formula": "C = ε₀A / d, U = ½CV²",
+      "explanation": "With dielectric K: C' = KC."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "3. Current Electricity",
+      "title": "Drift Velocity & Ohm's Law",
+      "formula": "I = n·e·A·v_d, R = ρL/A",
+      "explanation": "Wheatstone balance: P/Q = R/S."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "4. Moving Charges and Magnetism",
+      "title": "Biot-Savart & Lorentz Force",
+      "formula": "F = q(v × B), B_axis = μ₀IR² / 2(R²+x²)^(3/2)",
+      "explanation": "Centre of circular loop: B = μ₀I/2R."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "5. Magnetism and Matter",
+      "title": "Magnetic Susceptibility",
+      "formula": "χ_m = M/H, μ_r = 1 + χ_m",
+      "explanation": "Diamagnetic χ < 0, Paramagnetic small +, Ferromagnetic large +."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "6. Electromagnetic Induction",
+      "title": "Faraday & Lenz's Law",
+      "formula": "e = −N (dΦ/dt)",
+      "explanation": "Motional EMF: e = Blv."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "7. Alternating Current",
+      "title": "LCR Impedance & Resonance",
+      "formula": "Z = √[R² + (X_L − X_C)²], f₀ = 1/(2π√LC)",
+      "explanation": "At resonance cosφ = 1."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "8. Electromagnetic Waves",
+      "title": "Speed of EM Wave",
+      "formula": "c = 1/√(μ₀ε₀) = E₀/B₀",
+      "explanation": "E ⊥ B ⊥ direction of propagation."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "9. Ray Optics and Optical Instruments",
+      "title": "Lens Maker's Formula",
+      "formula": "1/f = (n₂/n₁ − 1)(1/R₁ − 1/R₂)",
+      "explanation": "Prism: n = sin[(A+δ_m)/2] / sin(A/2)."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "10. Wave Optics",
+      "title": "YDSE Fringe Width",
+      "formula": "β = λD / d",
+      "explanation": "Constructive: Δx = nλ; Destructive: (2n−1)λ/2."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "11. Dual Nature of Radiation and Matter",
+      "title": "Einstein's Photoelectric Equation",
+      "formula": "K_max = hν − φ₀ = eV₀",
+      "explanation": "de Broglie: λ = h/p = 12.27/√V Å (electron)."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "12. Atoms",
+      "title": "Bohr Radius & Energy",
+      "formula": "r_n = 0.529(n²/Z) Å, E_n = −13.6(Z²/n²) eV",
+      "explanation": "Ground state H atom: −13.6 eV."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "13. Nuclei",
+      "title": "Mass-Energy & Binding Energy",
+      "formula": "E = Δm·c², R = R₀·A^(1/3)",
+      "explanation": "1 u ≈ 931.5 MeV."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Physics",
+      "chapter": "14. Semiconductor Electronics",
+      "title": "p-n Junction & Rectifier",
+      "formula": "Full-wave rectifier efficiency ≈ 81.2%",
+      "explanation": "Intrinsic: n_e = n_h."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Chemistry",
+      "chapter": "1. Solutions",
+      "title": "Raoult's Law & Colligative Properties",
+      "formula": "ΔT_b = i·K_b·m, π = i·C·R·T",
+      "explanation": "Molality is temperature-independent."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Chemistry",
+      "chapter": "2. Electrochemistry",
+      "title": "Nernst Equation (298 K)",
+      "formula": "E_cell = E°_cell − (0.0591/n) log Q",
+      "explanation": "Kohlrausch: Λ°_m(AxBy) = xλ°(A⁺) + yλ°(B⁻)."
+    },
+    {
+      "className": "Class 12",
+      "subject": "Chemistry",
+      "chapter": "3. Chemical Kinetics",
+      "title": "First Order Rate & Half-Life",
+      "formula": "k = (2.303/t) log([R]₀/[R]), t₁/₂ = 0.693/k",
+      "explanation": "Arrhenius: k = A·e^(−E_a/RT)."
+    },
+    {
+      "className": "Class 10",
+      "subject": "Mathematics",
+      "chapter": "1. Real Numbers",
+      "title": "Euclid & HCF-LCM Relation",
+      "formula": "HCF(a,b) × LCM(a,b) = a × b",
+      "explanation": "For two positive integers a and b."
+    },
+    {
+      "className": "Class 10",
+      "subject": "Mathematics",
+      "chapter": "4. Quadratic Equations",
+      "title": "Quadratic Formula",
+      "formula": "x = [−b ± √(b² − 4ac)] / 2a",
+      "explanation": "D = b² − 4ac determines nature of roots."
+    },
+    {
+      "className": "Class 10",
+      "subject": "Mathematics",
+      "chapter": "8. Introduction to Trigonometry",
+      "title": "Fundamental Trig Identities",
+      "formula": "sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ",
+      "explanation": "Also 1 + cot²θ = cosec²θ."
+    },
+    {
+      "className": "Class 10",
+      "subject": "Science",
+      "chapter": "10. Light – Reflection and Refraction",
+      "title": "Mirror & Lens Formula",
+      "formula": "1/f = 1/v + 1/u (Mirror), 1/f = 1/v − 1/u (Lens)",
+      "explanation": "Power P = 1/f(m) in Dioptre (D)."
+    },
+    {
+      "className": "Class 10",
+      "subject": "Science",
+      "chapter": "12. Electricity",
+      "title": "Ohm's Law & Heating Effect",
+      "formula": "V = IR, P = VI = I²R = V²/R, H = I²Rt",
+      "explanation": "1 kWh = 3.6 × 10⁶ J."
+    }
+  ],
+  "quizzes": [
+    {
+      "question": "Let R = {(1,1),(2,2),(3,3)} on A = {1,2,3}. R is:",
+      "options": [
+        "Only reflexive",
+        "Only symmetric",
+        "Equivalence relation",
+        "Not transitive"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Relations and Functions"
+    },
+    {
+      "question": "The principal value of sin⁻¹(-1/2) is:",
+      "options": [
+        "π/6",
+        "-π/6",
+        "π/3",
+        "-π/3"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Inverse Trigonometric Functions"
+    },
+    {
+      "question": "If A is a skew-symmetric matrix, then its diagonal elements are all:",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "Any real number"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Matrices"
+    },
+    {
+      "question": "If A is a 3×3 matrix and |A| = 5, then |adj(A)| equals:",
+      "options": [
+        "5",
+        "25",
+        "125",
+        "1/5"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Determinants"
+    },
+    {
+      "question": "Derivative of e^(sin x) with respect to x is:",
+      "options": [
+        "cos x · e^(sin x)",
+        "sin x · e^(cos x)",
+        "e^(sin x)",
+        "-cos x · e^(sin x)"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Continuity and Differentiability"
+    },
+    {
+      "question": "The function f(x) = x² − 4x + 6 is strictly increasing on:",
+      "options": [
+        "(-∞, 2)",
+        "(2, ∞)",
+        "(-∞, ∞)",
+        "(0, 2)"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Application of Derivatives"
+    },
+    {
+      "question": "The value of ∫₀¹ dx/(1 + x²) is:",
       "options": [
         "π/2",
         "π/4",
@@ -92,34 +577,923 @@
         "π"
       ],
       "correctIndex": 1,
-      "answer": "[tan⁻¹x] from 0 to 1 = π/4 − 0 = π/4."
+      "targetClass": "Class 12",
+      "chapter": "Maths: Integrals"
     },
     {
-      "id": "bq_12m_short_1",
+      "question": "Area bounded by y = x², x-axis, and x = 0 to x = 2 is:",
+      "options": [
+        "2",
+        "4/3",
+        "8/3",
+        "8"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Application of Integrals"
+    },
+    {
+      "question": "The order and degree of (d²y/dx²)³ + (dy/dx)² + y = 0 are:",
+      "options": [
+        "Order 2, Degree 3",
+        "Order 3, Degree 2",
+        "Order 2, Degree 2",
+        "Order 1, Degree 3"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Differential Equations"
+    },
+    {
+      "question": "If |a × b| = |a · b|, then the angle between vectors a and b is:",
+      "options": [
+        "0°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Vector Algebra"
+    },
+    {
+      "question": "Direction cosines of a line equally inclined to all three axes are:",
+      "options": [
+        "(1,1,1)",
+        "(±1/√3, ±1/√3, ±1/√3)",
+        "(1/3,1/3,1/3)",
+        "(0,1,0)"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Three Dimensional Geometry"
+    },
+    {
+      "question": "The optimal value of an objective function Z = ax + by in a bounded feasible region lies at:",
+      "options": [
+        "Origin only",
+        "Any interior point",
+        "A corner point",
+        "Outside region"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Linear Programming"
+    },
+    {
+      "question": "If P(A)=0.4, P(B)=0.5 and A, B are independent, then P(A∩B) equals:",
+      "options": [
+        "0.9",
+        "0.2",
+        "0.1",
+        "0.25"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Maths: Probability"
+    },
+    {
+      "question": "SI unit of electric flux is:",
+      "options": [
+        "N·m²/C",
+        "N/C",
+        "V/m",
+        "C/m²"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Electric Charges and Fields"
+    },
+    {
+      "question": "Work done in moving a charge on an equipotential surface is:",
+      "options": [
+        "Positive",
+        "Negative",
+        "Zero",
+        "Infinite"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Electrostatic Potential and Capacitance"
+    },
+    {
+      "question": "SI unit of resistivity (specific resistance) is:",
+      "options": [
+        "Ω",
+        "Ω·m",
+        "Ω/m",
+        "S/m"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Current Electricity"
+    },
+    {
+      "question": "Magnetic force on a stationary charge in a uniform magnetic field is:",
+      "options": [
+        "qvB",
+        "qE",
+        "Zero",
+        "Infinite"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Moving Charges and Magnetism"
+    },
+    {
+      "question": "Which material has negative magnetic susceptibility?",
+      "options": [
+        "Iron",
+        "Aluminium",
+        "Copper",
+        "Nickel"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Magnetism and Matter"
+    },
+    {
+      "question": "Lenz's law is a direct consequence of the law of conservation of:",
+      "options": [
+        "Charge",
+        "Momentum",
+        "Energy",
+        "Mass"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Electromagnetic Induction"
+    },
+    {
+      "question": "At resonance in a series LCR circuit, the power factor cosφ is:",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "∞"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Alternating Current"
+    },
+    {
+      "question": "Which EM wave is used in night-vision cameras and TV remotes?",
+      "options": [
+        "UV rays",
+        "Infrared rays",
+        "X-rays",
+        "Gamma rays"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Electromagnetic Waves"
+    },
+    {
+      "question": "Total internal reflection occurs when light travels from:",
+      "options": [
+        "Rarer to denser",
+        "Denser to rarer (i > i_c)",
+        "Vacuum to glass",
+        "Air to water"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Ray Optics and Optical Instruments"
+    },
+    {
+      "question": "In YDSE, if slit width d is halved, the fringe width β becomes:",
+      "options": [
+        "Half",
+        "Double",
+        "Four times",
+        "Same"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Wave Optics"
+    },
+    {
+      "question": "The slope of stopping potential (V₀) vs frequency (ν) graph equals:",
+      "options": [
+        "h",
+        "h/e",
+        "e/h",
+        "h·e"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Dual Nature of Radiation and Matter"
+    },
+    {
+      "question": "Total energy of an electron in the first excited state (n = 2) of Hydrogen is:",
+      "options": [
+        "-13.6 eV",
+        "-3.4 eV",
+        "-1.51 eV",
+        "-6.8 eV"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Atoms"
+    },
+    {
+      "question": "Nuclear density is approximately independent of:",
+      "options": [
+        "Mass number A",
+        "Temperature",
+        "Both A and B",
+        "None"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Nuclei"
+    },
+    {
+      "question": "On doping pure silicon with phosphorus (pentavalent), we get:",
+      "options": [
+        "p-type",
+        "n-type",
+        "Insulator",
+        "Superconductor"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Physics: Semiconductor Electronics"
+    },
+    {
+      "question": "Which concentration term is independent of temperature?",
+      "options": [
+        "Molarity",
+        "Normality",
+        "Molality",
+        "Formality"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 12",
+      "chapter": "Chemistry: Solutions"
+    },
+    {
+      "question": "At equilibrium, the value of E_cell and ΔG° are related as:",
+      "options": [
+        "E_cell = 0",
+        "E_cell = E°_cell",
+        "ΔG = +nFE",
+        "K_c = 1"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 12",
+      "chapter": "Chemistry: Electrochemistry"
+    },
+    {
+      "question": "SI unit of rate constant k for a first-order reaction is:",
+      "options": [
+        "mol L⁻¹ s⁻¹",
+        "s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "L² mol⁻² s⁻¹"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 12",
+      "chapter": "Chemistry: Chemical Kinetics"
+    },
+    {
+      "question": "HCF(96, 404) × LCM(96, 404) equals:",
+      "options": [
+        "96 × 404",
+        "96 + 404",
+        "404 / 96",
+        "4"
+      ],
+      "correctIndex": 0,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Real Numbers"
+    },
+    {
+      "question": "If discriminant D = b² − 4ac = 0, the quadratic equation has:",
+      "options": [
+        "No real roots",
+        "Two distinct real roots",
+        "Two equal real roots",
+        "Infinite roots"
+      ],
+      "correctIndex": 2,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Quadratic Equations"
+    },
+    {
+      "question": "The value of 9 sec²A − 9 tan²A is:",
+      "options": [
+        "1",
+        "9",
+        "8",
+        "0"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 10",
+      "chapter": "Maths: Introduction to Trigonometry"
+    },
+    {
+      "question": "SI unit of Power of a Lens is:",
+      "options": [
+        "Watt",
+        "Dioptre",
+        "Joule",
+        "Tesla"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 10",
+      "chapter": "Science: Light – Reflection and Refraction"
+    },
+    {
+      "question": "Two resistors of 2 Ω and 4 Ω connected in parallel give equivalent resistance:",
+      "options": [
+        "6 Ω",
+        "4/3 Ω",
+        "3 Ω",
+        "2 Ω"
+      ],
+      "correctIndex": 1,
+      "targetClass": "Class 10",
+      "chapter": "Science: Electricity"
+    }
+  ],
+  "boardQuestions": [
+    {
+      "id": "bq12m_mcq_1",
       "className": "Class 12",
-      "board": "CBSE",
+      "board": "BOTH",
       "subject": "Mathematics",
-      "chapter": "7. Integrals",
+      "chapter": "1. Relations and Functions",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Let R = {(1,1),(2,2),(3,3)} on A = {1,2,3}. R is:",
+      "options": [
+        "Only reflexive",
+        "Only symmetric",
+        "Equivalence relation",
+        "Not transitive"
+      ],
+      "correctIndex": 2,
+      "answer": "Reflexive, symmetric, and transitive all hold."
+    },
+    {
+      "id": "bq12m_s_1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "1. Relations and Functions",
       "type": "short",
       "marks": 2,
-      "question": "Evaluate ∫ x·e^x dx using integration by parts.",
-      "answer": "u = x, dv = e^x dx (1m) ⇒ x·e^x − ∫ e^x dx = e^x(x − 1) + C (1m)."
+      "question": "Check whether R = {(a,b) ∈ Z×Z : a−b is even} is symmetric.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "If a−b is even, then b−a = −(a−b) is also even (1m), hence symmetric (1m)."
     },
     {
-      "id": "bq_12m_long_1",
+      "id": "bq12m_l_1",
       "className": "Class 12",
-      "board": "CBSE",
+      "board": "BOTH",
       "subject": "Mathematics",
       "chapter": "1. Relations and Functions",
       "type": "long",
       "marks": 5,
-      "question": "Show that the relation R on Z defined by R = {(a, b) : 2 divides (a − b)} is an equivalence relation. Also find the equivalence class [0].",
-      "answer": "Reflexive (1m) + Symmetric (1.5m) + Transitive (1.5m) + [0] = set of all even integers (1m)."
+      "question": "Prove that R = {(a,b) ∈ Z×Z : 2 divides (a−b)} is an equivalence relation and find [0].",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Reflexive (1m) + Symmetric (1.5m) + Transitive (1.5m) + [0] = all even integers (1m)."
     },
     {
-      "id": "bq_12p_mcq_1",
+      "id": "bq12m_mcq_2",
       "className": "Class 12",
-      "board": "CBSE",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "2. Inverse Trigonometric Functions",
+      "type": "mcq",
+      "marks": 1,
+      "question": "The principal value of sin⁻¹(-1/2) is:",
+      "options": [
+        "π/6",
+        "-π/6",
+        "π/3",
+        "-π/3"
+      ],
+      "correctIndex": 1,
+      "answer": "sin(-π/6) = -1/2 and -π/6 ∈ [-π/2, π/2]."
+    },
+    {
+      "id": "bq12m_s_2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "2. Inverse Trigonometric Functions",
+      "type": "short",
+      "marks": 2,
+      "question": "Evaluate cos⁻¹(cos(7π/6)).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "7π/6 ∉ [0, π]; write cos(2π − 5π/6) = cos(5π/6) (1m) ⇒ 5π/6 (1m)."
+    },
+    {
+      "id": "bq12m_l_2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "2. Inverse Trigonometric Functions",
+      "type": "long",
+      "marks": 5,
+      "question": "Prove tan⁻¹(1/2) + tan⁻¹(1/5) + tan⁻¹(1/8) = π/4.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Combine first two using tan⁻¹x+tan⁻¹y formula (2m), then combine with tan⁻¹(1/8) to get tan⁻¹(1) = π/4 (3m)."
+    },
+    {
+      "id": "bq12m_mcq_3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "3. Matrices",
+      "type": "mcq",
+      "marks": 1,
+      "question": "If A is a skew-symmetric matrix, then its diagonal elements are all:",
+      "options": [
+        "1",
+        "-1",
+        "0",
+        "Any real number"
+      ],
+      "correctIndex": 2,
+      "answer": "aᵢᵢ = −aᵢᵢ ⇒ 2aᵢᵢ = 0 ⇒ aᵢᵢ = 0."
+    },
+    {
+      "id": "bq12m_s_3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "3. Matrices",
+      "type": "short",
+      "marks": 2,
+      "question": "If A and B are symmetric matrices, prove AB − BA is skew-symmetric.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "(AB − BA)ᵀ = BᵀAᵀ − AᵀBᵀ = BA − AB = −(AB − BA) (2m)."
+    },
+    {
+      "id": "bq12m_l_3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "3. Matrices",
+      "type": "long",
+      "marks": 5,
+      "question": "Express A = [[3,5],[1,-1]] as sum of symmetric and skew-symmetric matrices and verify.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Compute Aᵀ (1m), P = ½(A+Aᵀ) (1.5m), Q = ½(A−Aᵀ) (1.5m), verify P+Q=A (1m)."
+    },
+    {
+      "id": "bq12m_mcq_4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "4. Determinants",
+      "type": "mcq",
+      "marks": 1,
+      "question": "If A is a 3×3 matrix and |A| = 5, then |adj(A)| equals:",
+      "options": [
+        "5",
+        "25",
+        "125",
+        "1/5"
+      ],
+      "correctIndex": 1,
+      "answer": "|adj(A)| = |A|^(3−1) = 5² = 25."
+    },
+    {
+      "id": "bq12m_s_4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "4. Determinants",
+      "type": "short",
+      "marks": 2,
+      "question": "Find the value of k if area of triangle with vertices (k,0), (4,0), (0,2) is 4 sq units.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "½|k(0−2)+4(2−0)| = 4 (1m) ⇒ |8−2k| = 8 ⇒ k = 0 or 8 (1m)."
+    },
+    {
+      "id": "bq12m_l_4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "4. Determinants",
+      "type": "long",
+      "marks": 5,
+      "question": "Solve the system using matrix method: x + y + z = 6, 2x − y + z = 3, x − 2y + 3z = 6.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Write AX=B (1m), find |A| (1m), find adj(A) & A⁻¹ (2m), compute X = A⁻¹B = (1,2,3) (1m)."
+    },
+    {
+      "id": "bq12m_mcq_5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "5. Continuity and Differentiability",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Derivative of e^(sin x) with respect to x is:",
+      "options": [
+        "cos x · e^(sin x)",
+        "sin x · e^(cos x)",
+        "e^(sin x)",
+        "-cos x · e^(sin x)"
+      ],
+      "correctIndex": 0,
+      "answer": "By chain rule: e^(sin x) · d/dx(sin x) = cos x · e^(sin x)."
+    },
+    {
+      "id": "bq12m_s_5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "5. Continuity and Differentiability",
+      "type": "short",
+      "marks": 2,
+      "question": "Find dy/dx if x = a(θ − sin θ) and y = a(1 − cos θ).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "dx/dθ = a(1−cos θ), dy/dθ = a sin θ (1m) ⇒ dy/dx = cot(θ/2) (1m)."
+    },
+    {
+      "id": "bq12m_l_5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "5. Continuity and Differentiability",
+      "type": "long",
+      "marks": 5,
+      "question": "If y = (tan⁻¹x)², show that (x²+1)² y₂ + 2x(x²+1) y₁ = 2.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Compute y₁ = 2tan⁻¹x/(1+x²) (1.5m), cross-multiply & differentiate again (2.5m), rearrange (1m)."
+    },
+    {
+      "id": "bq12m_mcq_6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "6. Application of Derivatives",
+      "type": "mcq",
+      "marks": 1,
+      "question": "The function f(x) = x² − 4x + 6 is strictly increasing on:",
+      "options": [
+        "(-∞, 2)",
+        "(2, ∞)",
+        "(-∞, ∞)",
+        "(0, 2)"
+      ],
+      "correctIndex": 1,
+      "answer": "f'(x) = 2x − 4 > 0 ⇒ x > 2."
+    },
+    {
+      "id": "bq12m_s_6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "6. Application of Derivatives",
+      "type": "short",
+      "marks": 2,
+      "question": "Find the intervals where f(x) = 2x³ − 3x² − 36x + 7 is strictly decreasing.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "f'(x) = 6(x−3)(x+2) < 0 (1m) ⇒ x ∈ (−2, 3) (1m)."
+    },
+    {
+      "id": "bq12m_l_6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "6. Application of Derivatives",
+      "type": "long",
+      "marks": 5,
+      "question": "Show that of all rectangles inscribed in a given circle of radius R, the square has maximum area.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Express A = 4R²sinθcosθ = 2R²sin2θ (2m), maximize at 2θ = π/2 ⇒ θ = π/4 (2m), prove length = breadth (1m)."
+    },
+    {
+      "id": "bq12m_mcq_7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "7. Integrals",
+      "type": "mcq",
+      "marks": 1,
+      "question": "The value of ∫₀¹ dx/(1 + x²) is:",
+      "options": [
+        "π/2",
+        "π/4",
+        "π/3",
+        "π"
+      ],
+      "correctIndex": 1,
+      "answer": "[tan⁻¹x]₀¹ = π/4 − 0 = π/4."
+    },
+    {
+      "id": "bq12m_s_7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "7. Integrals",
+      "type": "short",
+      "marks": 2,
+      "question": "Evaluate ∫ eˣ(sin x + cos x) dx.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Apply ∫eˣ[f(x)+f'(x)]dx with f(x)=sin x (1m) ⇒ eˣsin x + C (1m)."
+    },
+    {
+      "id": "bq12m_l_7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "7. Integrals",
+      "type": "long",
+      "marks": 5,
+      "question": "Evaluate ∫₀^(π/2) [√sin x / (√sin x + √cos x)] dx using definite integral properties.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Let I = integral (1m), apply King's property f(a−x) (2m), add 2I = ∫₀^(π/2) 1 dx = π/2 ⇒ I = π/4 (2m)."
+    },
+    {
+      "id": "bq12m_mcq_8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "8. Application of Integrals",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Area bounded by y = x², x-axis, and x = 0 to x = 2 is:",
+      "options": [
+        "2",
+        "4/3",
+        "8/3",
+        "8"
+      ],
+      "correctIndex": 2,
+      "answer": "∫₀² x² dx = [x³/3]₀² = 8/3."
+    },
+    {
+      "id": "bq12m_s_8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "8. Application of Integrals",
+      "type": "short",
+      "marks": 2,
+      "question": "Find the area of the region enclosed by the ellipse x²/16 + y²/9 = 1.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "By symmetry A = 4∫₀⁴ (3/4)√(16−x²) dx (1m) ⇒ 12π sq units (1m)."
+    },
+    {
+      "id": "bq12m_l_8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "8. Application of Integrals",
+      "type": "long",
+      "marks": 5,
+      "question": "Find the area of the circle x² + y² = a² using integration.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "A = 4∫₀ᵃ √(a²−x²) dx (1.5m), substitute formula (2m), simplify to πa² (1.5m)."
+    },
+    {
+      "id": "bq12m_mcq_9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "9. Differential Equations",
+      "type": "mcq",
+      "marks": 1,
+      "question": "The order and degree of (d²y/dx²)³ + (dy/dx)² + y = 0 are:",
+      "options": [
+        "Order 2, Degree 3",
+        "Order 3, Degree 2",
+        "Order 2, Degree 2",
+        "Order 1, Degree 3"
+      ],
+      "correctIndex": 0,
+      "answer": "Highest derivative is d²y/dx² (order 2), raised to power 3 (degree 3)."
+    },
+    {
+      "id": "bq12m_s_9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "9. Differential Equations",
+      "type": "short",
+      "marks": 2,
+      "question": "Find the integrating factor of dy/dx + y·cot x = 2 cos x.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "P = cot x ⇒ ∫cot x dx = ln|sin x| (1m) ⇒ IF = sin x (1m)."
+    },
+    {
+      "id": "bq12m_l_9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "9. Differential Equations",
+      "type": "long",
+      "marks": 5,
+      "question": "Solve x dy/dx + 2y = x² log x (x > 0).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Divide by x (1m), find IF = x² (1m), solve y·x² = ∫x³ log x dx using IBP (2.5m), final answer (0.5m)."
+    },
+    {
+      "id": "bq12m_mcq_10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "10. Vector Algebra",
+      "type": "mcq",
+      "marks": 1,
+      "question": "If |a × b| = |a · b|, then the angle between vectors a and b is:",
+      "options": [
+        "0°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "correctIndex": 2,
+      "answer": "sinθ = cosθ ⇒ tanθ = 1 ⇒ θ = 45°."
+    },
+    {
+      "id": "bq12m_s_10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "10. Vector Algebra",
+      "type": "short",
+      "marks": 2,
+      "question": "Find the area of a parallelogram with adjacent sides a = i+j+k and b = 2i−j+3k.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Compute a×b = 4i−j−3k (1m) ⇒ |a×b| = √26 sq units (1m)."
+    },
+    {
+      "id": "bq12m_l_10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "10. Vector Algebra",
+      "type": "long",
+      "marks": 5,
+      "question": "Given a = i+2j−k and b = 3i−j+2k, find a unit vector perpendicular to both a and b.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Compute a×b (2m), find magnitude |a×b| (1.5m), divide to get unit vector (1.5m)."
+    },
+    {
+      "id": "bq12m_mcq_11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "11. Three Dimensional Geometry",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Direction cosines of a line equally inclined to all three axes are:",
+      "options": [
+        "(1,1,1)",
+        "(±1/√3, ±1/√3, ±1/√3)",
+        "(1/3,1/3,1/3)",
+        "(0,1,0)"
+      ],
+      "correctIndex": 1,
+      "answer": "3l² = 1 ⇒ l = m = n = ±1/√3."
+    },
+    {
+      "id": "bq12m_s_11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "11. Three Dimensional Geometry",
+      "type": "short",
+      "marks": 2,
+      "question": "Find the angle between lines with direction ratios (1, 2, −2) and (3, −2, 6).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "cosθ = |(3−4−12)| / (3×7) = 13/21 (1m) ⇒ θ = cos⁻¹(13/21) (1m)."
+    },
+    {
+      "id": "bq12m_l_11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "11. Three Dimensional Geometry",
+      "type": "long",
+      "marks": 5,
+      "question": "Find the shortest distance between lines r=(i+2j+k)+λ(i−j+k) and r=(2i−j−k)+μ(2i+j+2k).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Identify a₁,a₂,b₁,b₂ (1m), compute a₂−a₁ & b₁×b₂ (2m), apply formula to get 3√2/2 (2m)."
+    },
+    {
+      "id": "bq12m_mcq_12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "12. Linear Programming",
+      "type": "mcq",
+      "marks": 1,
+      "question": "The optimal value of an objective function Z = ax + by in a bounded feasible region lies at:",
+      "options": [
+        "Origin only",
+        "Any interior point",
+        "A corner point",
+        "Outside region"
+      ],
+      "correctIndex": 2,
+      "answer": "Fundamental theorem of LPP."
+    },
+    {
+      "id": "bq12m_s_12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "12. Linear Programming",
+      "type": "short",
+      "marks": 2,
+      "question": "Define feasible region and optimal solution in LPP.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Feasible region satisfies all constraints (1m); optimal solution maximizes/minimizes Z (1m)."
+    },
+    {
+      "id": "bq12m_l_12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "12. Linear Programming",
+      "type": "long",
+      "marks": 5,
+      "question": "Maximize Z = 3x + 4y subject to x + y ≤ 4, x ≥ 0, y ≥ 0 using corner point method.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Plot constraint line (1.5m), shade feasible triangle (1m), evaluate Z at (0,0),(4,0),(0,4) (1.5m), max Z=16 at (0,4) (1m)."
+    },
+    {
+      "id": "bq12m_mcq_13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "13. Probability",
+      "type": "mcq",
+      "marks": 1,
+      "question": "If P(A)=0.4, P(B)=0.5 and A, B are independent, then P(A∩B) equals:",
+      "options": [
+        "0.9",
+        "0.2",
+        "0.1",
+        "0.25"
+      ],
+      "correctIndex": 1,
+      "answer": "P(A∩B) = 0.4 × 0.5 = 0.2."
+    },
+    {
+      "id": "bq12m_s_13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "13. Probability",
+      "type": "short",
+      "marks": 2,
+      "question": "A die is thrown twice. Find the probability of getting an odd number at least once.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "P(no odd) = (3/6)² = 1/4 (1m) ⇒ P(at least one odd) = 3/4 (1m)."
+    },
+    {
+      "id": "bq12m_l_13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "13. Probability",
+      "type": "long",
+      "marks": 5,
+      "question": "Bag I has 3 red, 4 black balls; Bag II has 5 red, 6 black. One ball is drawn from a randomly chosen bag and is red. Find probability it came from Bag II.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Define events E₁,E₂,A (1m), write prior & conditional probs (1.5m), apply Bayes' Theorem = 35/68 (2.5m)."
+    },
+    {
+      "id": "bq12p_mcq_1",
+      "className": "Class 12",
+      "board": "BOTH",
       "subject": "Physics",
       "chapter": "1. Electric Charges and Fields",
       "type": "mcq",
@@ -132,32 +1506,828 @@
         "C/m²"
       ],
       "correctIndex": 0,
-      "answer": "Φ = E·A ⇒ (N/C)·m² = N·m²/C."
+      "answer": "Φ = E·A = (N/C)·m²."
     },
     {
-      "id": "bq_12p_short_1",
+      "id": "bq12p_s_1",
       "className": "Class 12",
-      "board": "CBSE",
+      "board": "BOTH",
       "subject": "Physics",
       "chapter": "1. Electric Charges and Fields",
       "type": "short",
       "marks": 2,
-      "question": "State Gauss's Law in electrostatics and write its mathematical expression.",
-      "answer": "Statement (1m): total flux through closed surface = q_enclosed/ε₀; Formula (1m): ∮ E·dA = q_in / ε₀."
+      "question": "Define electric dipole moment and state its SI unit and direction.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "p = q·2a (1m); SI unit C·m, direction −q to +q (1m)."
     },
     {
-      "id": "bq_12p_long_1",
+      "id": "bq12p_l_1",
       "className": "Class 12",
-      "board": "CBSE",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "1. Electric Charges and Fields",
+      "type": "long",
+      "marks": 5,
+      "question": "Using Gauss's Law, derive electric field due to an infinitely long straight uniformly charged wire.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Gaussian cylinder diagram (1m), flux = E·2πrl (1.5m), apply Gauss law (1.5m), E = λ/(2πε₀r) (1m)."
+    },
+    {
+      "id": "bq12p_mcq_2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "2. Electrostatic Potential and Capacitance",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Work done in moving a charge on an equipotential surface is:",
+      "options": [
+        "Positive",
+        "Negative",
+        "Zero",
+        "Infinite"
+      ],
+      "correctIndex": 2,
+      "answer": "W = qΔV and ΔV = 0 on equipotential surface."
+    },
+    {
+      "id": "bq12p_s_2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "2. Electrostatic Potential and Capacitance",
+      "type": "short",
+      "marks": 2,
+      "question": "Three capacitors of 3 μF each are connected in series. Find equivalent capacitance.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "1/C = 1/3 + 1/3 + 1/3 = 1 ⇒ C = 1 μF (2m)."
+    },
+    {
+      "id": "bq12p_l_2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "2. Electrostatic Potential and Capacitance",
+      "type": "long",
+      "marks": 5,
+      "question": "Derive the capacitance of a parallel plate capacitor with a dielectric slab of thickness t (< d).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Diagram & fields E₀, E₀/K (1.5m), potential V = E₀(d−t) + E₀t/K (2m), final C = ε₀A / (d−t+t/K) (1.5m)."
+    },
+    {
+      "id": "bq12p_mcq_3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "3. Current Electricity",
+      "type": "mcq",
+      "marks": 1,
+      "question": "SI unit of resistivity (specific resistance) is:",
+      "options": [
+        "Ω",
+        "Ω·m",
+        "Ω/m",
+        "S/m"
+      ],
+      "correctIndex": 1,
+      "answer": "ρ = RA/L ⇒ Ω·m²/m = Ω·m."
+    },
+    {
+      "id": "bq12p_s_3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "3. Current Electricity",
+      "type": "short",
+      "marks": 2,
+      "question": "State Kirchhoff's two laws for electrical circuits.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Junction law: ΣI = 0 (1m); Loop law: ΣΔV = 0 (1m)."
+    },
+    {
+      "id": "bq12p_l_3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "3. Current Electricity",
+      "type": "long",
+      "marks": 5,
+      "question": "Derive the balance condition of a Wheatstone Bridge using Kirchhoff's laws.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Labeled bridge diagram (1m), write KVL for both loops (2.5m), show P/Q = R/S when I_g = 0 (1.5m)."
+    },
+    {
+      "id": "bq12p_mcq_4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "4. Moving Charges and Magnetism",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Magnetic force on a stationary charge in a uniform magnetic field is:",
+      "options": [
+        "qvB",
+        "qE",
+        "Zero",
+        "Infinite"
+      ],
+      "correctIndex": 2,
+      "answer": "Since v = 0, F = qvBsinθ = 0."
+    },
+    {
+      "id": "bq12p_s_4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "4. Moving Charges and Magnetism",
+      "type": "short",
+      "marks": 2,
+      "question": "How is a galvanometer converted into an ammeter?",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "By connecting a low resistance (shunt) in parallel (1m); S = I_gG/(I−I_g) (1m)."
+    },
+    {
+      "id": "bq12p_l_4",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "4. Moving Charges and Magnetism",
+      "type": "long",
+      "marks": 5,
+      "question": "Derive the magnetic field on the axis of a circular current-carrying loop using Biot-Savart Law.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Diagram with dB components (1.5m), cancel vertical components (1m), integrate horizontal (1.5m), final expression (1m)."
+    },
+    {
+      "id": "bq12p_mcq_5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "5. Magnetism and Matter",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which material has negative magnetic susceptibility?",
+      "options": [
+        "Iron",
+        "Aluminium",
+        "Copper",
+        "Nickel"
+      ],
+      "correctIndex": 2,
+      "answer": "Copper is diamagnetic (χ_m < 0)."
+    },
+    {
+      "id": "bq12p_s_5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "5. Magnetism and Matter",
+      "type": "short",
+      "marks": 2,
+      "question": "Write two differences between paramagnetic and ferromagnetic substances.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Susceptibility size (1m) + behavior in non-uniform field/Curie law (1m)."
+    },
+    {
+      "id": "bq12p_l_5",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "5. Magnetism and Matter",
+      "type": "long",
+      "marks": 5,
+      "question": "Compare diamagnetic, paramagnetic, and ferromagnetic materials on any five properties.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "1 mark per valid comparative property (field lines, χ, μ_r, temp dependence, examples)."
+    },
+    {
+      "id": "bq12p_mcq_6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "6. Electromagnetic Induction",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Lenz's law is a direct consequence of the law of conservation of:",
+      "options": [
+        "Charge",
+        "Momentum",
+        "Energy",
+        "Mass"
+      ],
+      "correctIndex": 2,
+      "answer": "Work done against opposing force converts to electrical energy."
+    },
+    {
+      "id": "bq12p_s_6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "6. Electromagnetic Induction",
+      "type": "short",
+      "marks": 2,
+      "question": "State Faraday's laws of electromagnetic induction.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Induced EMF when flux changes (1m) and magnitude e = −dΦ/dt (1m)."
+    },
+    {
+      "id": "bq12p_l_6",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "6. Electromagnetic Induction",
+      "type": "long",
+      "marks": 5,
+      "question": "Derive self-inductance of a long solenoid of length l, area A, and N turns.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "B = μ₀nI (1.5m), flux Φ = NBA (1.5m), L = Φ/I = μ₀N²A/l (2m)."
+    },
+    {
+      "id": "bq12p_mcq_7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "7. Alternating Current",
+      "type": "mcq",
+      "marks": 1,
+      "question": "At resonance in a series LCR circuit, the power factor cosφ is:",
+      "options": [
+        "0",
+        "0.5",
+        "1",
+        "∞"
+      ],
+      "correctIndex": 2,
+      "answer": "X_L = X_C ⇒ Z = R ⇒ cosφ = R/Z = 1."
+    },
+    {
+      "id": "bq12p_s_7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "7. Alternating Current",
+      "type": "short",
+      "marks": 2,
+      "question": "Why is AC not measured by a moving coil galvanometer?",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Average value of AC over a full cycle is zero (2m)."
+    },
+    {
+      "id": "bq12p_l_7",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "7. Alternating Current",
+      "type": "long",
+      "marks": 5,
+      "question": "Explain the principle, construction, and working of a step-up transformer with energy losses.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Mutual induction principle (1m), diagram & formula Vs/Vp = Ns/Np (2m), any 4 losses (2m)."
+    },
+    {
+      "id": "bq12p_mcq_8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "8. Electromagnetic Waves",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which EM wave is used in night-vision cameras and TV remotes?",
+      "options": [
+        "UV rays",
+        "Infrared rays",
+        "X-rays",
+        "Gamma rays"
+      ],
+      "correctIndex": 1,
+      "answer": "Infrared radiation is used in remotes and thermal imaging."
+    },
+    {
+      "id": "bq12p_s_8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "8. Electromagnetic Waves",
+      "type": "short",
+      "marks": 2,
+      "question": "Arrange gamma rays, microwaves, visible light, and X-rays in increasing order of wavelength.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Gamma < X-rays < Visible < Microwaves (2m)."
+    },
+    {
+      "id": "bq12p_l_8",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "8. Electromagnetic Waves",
+      "type": "long",
+      "marks": 5,
+      "question": "Describe any five regions of the electromagnetic spectrum with one use each.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "1 mark per correctly named wave + production/use."
+    },
+    {
+      "id": "bq12p_mcq_9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "9. Ray Optics and Optical Instruments",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Total internal reflection occurs when light travels from:",
+      "options": [
+        "Rarer to denser",
+        "Denser to rarer (i > i_c)",
+        "Vacuum to glass",
+        "Air to water"
+      ],
+      "correctIndex": 1,
+      "answer": "Both conditions: denser→rarer and angle i > critical angle."
+    },
+    {
+      "id": "bq12p_s_9",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "9. Ray Optics and Optical Instruments",
+      "type": "short",
+      "marks": 2,
+      "question": "Write two conditions for total internal reflection (TIR).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Denser to rarer medium (1m) and angle of incidence > critical angle (1m)."
+    },
+    {
+      "id": "bq12p_l_9",
+      "className": "Class 12",
+      "board": "BOTH",
       "subject": "Physics",
       "chapter": "9. Ray Optics and Optical Instruments",
       "type": "long",
       "marks": 5,
-      "question": "Derive the Lens Maker's Formula for a thin convex lens of refractive index n₂ placed in a medium of refractive index n₁.",
-      "answer": "Ray diagram (1m) + refraction at both spherical surfaces (3m) + final formula 1/f = (n₂/n₁ − 1)(1/R₁ − 1/R₂) (1m)."
+      "question": "Derive the Lens Maker's Formula for a thin convex lens of refractive index n₂ in medium n₁.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Labeled ray diagram (1m), refraction at surface 1 & 2 (2.5m), add equations & simplify (1.5m)."
     },
     {
-      "id": "bq_10m_mcq_1",
+      "id": "bq12p_mcq_10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "10. Wave Optics",
+      "type": "mcq",
+      "marks": 1,
+      "question": "In YDSE, if slit width d is halved, the fringe width β becomes:",
+      "options": [
+        "Half",
+        "Double",
+        "Four times",
+        "Same"
+      ],
+      "correctIndex": 1,
+      "answer": "β ∝ 1/d ⇒ halving d doubles β."
+    },
+    {
+      "id": "bq12p_s_10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "10. Wave Optics",
+      "type": "short",
+      "marks": 2,
+      "question": "State Huygens' principle of secondary wavelets.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Each point on wavefront is a secondary source (1m); common forward tangent gives new wavefront (1m)."
+    },
+    {
+      "id": "bq12p_l_10",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "10. Wave Optics",
+      "type": "long",
+      "marks": 5,
+      "question": "Prove the law of refraction (Snell's Law) using Huygens' wave theory.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Labeled wavefront diagram (1.5m), find sin i and sin r (2m), prove sin i / sin r = v₁/v₂ = n₂₁ (1.5m)."
+    },
+    {
+      "id": "bq12p_mcq_11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "11. Dual Nature of Radiation and Matter",
+      "type": "mcq",
+      "marks": 1,
+      "question": "The slope of stopping potential (V₀) vs frequency (ν) graph equals:",
+      "options": [
+        "h",
+        "h/e",
+        "e/h",
+        "h·e"
+      ],
+      "correctIndex": 1,
+      "answer": "V₀ = (h/e)ν − φ₀/e ⇒ slope = h/e."
+    },
+    {
+      "id": "bq12p_s_11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "11. Dual Nature of Radiation and Matter",
+      "type": "short",
+      "marks": 2,
+      "question": "Calculate de Broglie wavelength of an electron accelerated through 100 V.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "λ = 12.27 / √100 = 1.227 Å (2m)."
+    },
+    {
+      "id": "bq12p_l_11",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "11. Dual Nature of Radiation and Matter",
+      "type": "long",
+      "marks": 5,
+      "question": "Explain Einstein's photoelectric equation and verify laws of photoelectric emission from it.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Equation derivation (2m) + threshold frequency, intensity independence, instantaneous emission (3m)."
+    },
+    {
+      "id": "bq12p_mcq_12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "12. Atoms",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Total energy of an electron in the first excited state (n = 2) of Hydrogen is:",
+      "options": [
+        "-13.6 eV",
+        "-3.4 eV",
+        "-1.51 eV",
+        "-6.8 eV"
+      ],
+      "correctIndex": 1,
+      "answer": "E₂ = −13.6 / 2² = −3.4 eV."
+    },
+    {
+      "id": "bq12p_s_12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "12. Atoms",
+      "type": "short",
+      "marks": 2,
+      "question": "State two drawbacks of Rutherford's atomic model.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Stability of atom (1m) and line spectrum explanation (1m)."
+    },
+    {
+      "id": "bq12p_l_12",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "12. Atoms",
+      "type": "long",
+      "marks": 5,
+      "question": "State Bohr's postulates and derive the radius of the nth orbit of Hydrogen atom.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Three postulates (2m) + equate centripetal force & electrostatic force + angular momentum quantization (3m)."
+    },
+    {
+      "id": "bq12p_mcq_13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "13. Nuclei",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Nuclear density is approximately independent of:",
+      "options": [
+        "Mass number A",
+        "Temperature",
+        "Both A and B",
+        "None"
+      ],
+      "correctIndex": 2,
+      "answer": "Nuclear density ρ ≈ 2.3 × 10¹⁷ kg/m³ is constant for all nuclei."
+    },
+    {
+      "id": "bq12p_s_13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "13. Nuclei",
+      "type": "short",
+      "marks": 2,
+      "question": "Distinguish between nuclear fission and nuclear fusion (2 points).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Splitting vs combining (1m) + energy/conditions example (1m)."
+    },
+    {
+      "id": "bq12p_l_13",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "13. Nuclei",
+      "type": "long",
+      "marks": 5,
+      "question": "Draw the binding energy per nucleon vs mass number curve and explain fission and fusion from it.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Accurate curve (2m), stability peak near Fe-56 (1m), fission (heavy) & fusion (light) explanation (2m)."
+    },
+    {
+      "id": "bq12p_mcq_14",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "14. Semiconductor Electronics",
+      "type": "mcq",
+      "marks": 1,
+      "question": "On doping pure silicon with phosphorus (pentavalent), we get:",
+      "options": [
+        "p-type",
+        "n-type",
+        "Insulator",
+        "Superconductor"
+      ],
+      "correctIndex": 1,
+      "answer": "Pentavalent impurity donates free electrons ⇒ n-type."
+    },
+    {
+      "id": "bq12p_s_14",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "14. Semiconductor Electronics",
+      "type": "short",
+      "marks": 2,
+      "question": "Why is a p-n junction diode operated in reverse bias in a photodiode?",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Fractional change in minority carrier current is much easier to detect (2m)."
+    },
+    {
+      "id": "bq12p_l_14",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Physics",
+      "chapter": "14. Semiconductor Electronics",
+      "type": "long",
+      "marks": 5,
+      "question": "Explain the working of a full-wave bridge/center-tap rectifier with neat circuit diagram and input-output waveforms.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Circuit diagram (1.5m), positive & negative half-cycle working (2m), waveforms (1.5m)."
+    },
+    {
+      "id": "bq12c_mcq_1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapter": "1. Solutions",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Which concentration term is independent of temperature?",
+      "options": [
+        "Molarity",
+        "Normality",
+        "Molality",
+        "Formality"
+      ],
+      "correctIndex": 2,
+      "answer": "Molality uses mass of solvent (kg), which does not change with temperature."
+    },
+    {
+      "id": "bq12c_s_1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapter": "1. Solutions",
+      "type": "short",
+      "marks": 2,
+      "question": "State Henry's law and give one application.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "p = K_H · x (1m); carbonated drinks / scuba diving (1m)."
+    },
+    {
+      "id": "bq12c_l_1",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapter": "1. Solutions",
+      "type": "long",
+      "marks": 5,
+      "question": "Define osmotic pressure and show how it is used to determine molar mass of a macromolecule.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Definition & π=CRT (2m), derive M₂ = w₂RT/(πV) (1.5m), advantages over other properties (1.5m)."
+    },
+    {
+      "id": "bq12c_mcq_2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapter": "2. Electrochemistry",
+      "type": "mcq",
+      "marks": 1,
+      "question": "At equilibrium, the value of E_cell and ΔG° are related as:",
+      "options": [
+        "E_cell = 0",
+        "E_cell = E°_cell",
+        "ΔG = +nFE",
+        "K_c = 1"
+      ],
+      "correctIndex": 0,
+      "answer": "No net reaction at equilibrium ⇒ E_cell = 0."
+    },
+    {
+      "id": "bq12c_s_2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapter": "2. Electrochemistry",
+      "type": "short",
+      "marks": 2,
+      "question": "State Kohlrausch's law of independent migration of ions.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Statement (1m) + one application (α or Λ°_m for weak electrolyte) (1m)."
+    },
+    {
+      "id": "bq12c_l_2",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapter": "2. Electrochemistry",
+      "type": "long",
+      "marks": 5,
+      "question": "Write the Nernst equation for Daniell cell and calculate E_cell at 298 K when [Zn²⁺]=0.1 M, [Cu²⁺]=0.01 M (E°=1.10 V).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Formula (1.5m), substitute n=2, Q=10 (2m), final E_cell = 1.0705 V (1.5m)."
+    },
+    {
+      "id": "bq12c_mcq_3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapter": "3. Chemical Kinetics",
+      "type": "mcq",
+      "marks": 1,
+      "question": "SI unit of rate constant k for a first-order reaction is:",
+      "options": [
+        "mol L⁻¹ s⁻¹",
+        "s⁻¹",
+        "L mol⁻¹ s⁻¹",
+        "L² mol⁻² s⁻¹"
+      ],
+      "correctIndex": 1,
+      "answer": "Unit of k for nth order is (mol/L)^(1−n) s⁻¹; for n=1 ⇒ s⁻¹."
+    },
+    {
+      "id": "bq12c_s_3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapter": "3. Chemical Kinetics",
+      "type": "short",
+      "marks": 2,
+      "question": "Distinguish between order and molecularity of a reaction (2 points).",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Experimental vs theoretical (1m); zero/fraction possible vs always whole number (1m)."
+    },
+    {
+      "id": "bq12c_l_3",
+      "className": "Class 12",
+      "board": "BOTH",
+      "subject": "Chemistry",
+      "chapter": "3. Chemical Kinetics",
+      "type": "long",
+      "marks": 5,
+      "question": "Derive the integrated rate law for a first-order reaction and show t₁/₂ is independent of [R]₀.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Differential form & integrate (2.5m), log conversion (1.5m), put [R]=[R]₀/2 ⇒ t₁/₂ = 0.693/k (1m)."
+    },
+    {
+      "id": "bq10_1_mcq",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "1. Real Numbers",
+      "type": "mcq",
+      "marks": 1,
+      "question": "HCF(96, 404) × LCM(96, 404) equals:",
+      "options": [
+        "96 × 404",
+        "96 + 404",
+        "404 / 96",
+        "4"
+      ],
+      "correctIndex": 0,
+      "answer": "Product of HCF and LCM equals product of the two numbers."
+    },
+    {
+      "id": "bq10_1_s",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "1. Real Numbers",
+      "type": "short",
+      "marks": 2,
+      "question": "Prove that √5 is an irrational number.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Assume √5 = p/q coprime (0.5m), show 5 divides p & q (1m), contradiction (0.5m)."
+    },
+    {
+      "id": "bq10_1_l",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "1. Real Numbers",
+      "type": "long",
+      "marks": 5,
+      "question": "Use Fundamental Theorem of Arithmetic to find HCF & LCM of 12, 15, and 21, and explain why 6ⁿ cannot end with digit 0.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Prime factorization (1.5m), HCF=3 & LCM=420 (1.5m), 6ⁿ lacks factor 5 (2m)."
+    },
+    {
+      "id": "bq10_2_mcq",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "4. Quadratic Equations",
+      "type": "mcq",
+      "marks": 1,
+      "question": "If discriminant D = b² − 4ac = 0, the quadratic equation has:",
+      "options": [
+        "No real roots",
+        "Two distinct real roots",
+        "Two equal real roots",
+        "Infinite roots"
+      ],
+      "correctIndex": 2,
+      "answer": "Equal real roots x = −b/2a."
+    },
+    {
+      "id": "bq10_2_s",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "4. Quadratic Equations",
+      "type": "short",
+      "marks": 2,
+      "question": "Find the value of k for which 2x² + kx + 3 = 0 has two equal roots.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "D = k² − 24 = 0 (1m) ⇒ k = ±2√6 (1m)."
+    },
+    {
+      "id": "bq10_2_l",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "4. Quadratic Equations",
+      "type": "long",
+      "marks": 5,
+      "question": "Solve a word problem: sum of ages of two friends is 20, four years ago product was 48. Find present ages.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Form equation (2m), solve discriminant (2m), verify roots (1m)."
+    },
+    {
+      "id": "bq10_3_mcq",
       "className": "Class 10",
       "board": "BOTH",
       "subject": "Mathematics",
@@ -166,24 +2336,127 @@
       "marks": 1,
       "question": "The value of 9 sec²A − 9 tan²A is:",
       "options": [
-        "0",
         "1",
+        "9",
         "8",
-        "9"
+        "0"
       ],
-      "correctIndex": 3,
+      "correctIndex": 1,
       "answer": "9(sec²A − tan²A) = 9(1) = 9."
     },
     {
-      "id": "bq_10s_short_1",
+      "id": "bq10_3_s",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "8. Introduction to Trigonometry",
+      "type": "short",
+      "marks": 2,
+      "question": "If sin A = 3/4, calculate cos A and tan A.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "cos A = √7/4 (1m), tan A = 3/√7 (1m)."
+    },
+    {
+      "id": "bq10_3_l",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Mathematics",
+      "chapter": "8. Introduction to Trigonometry",
+      "type": "long",
+      "marks": 5,
+      "question": "Prove (sin A + cosec A)² + (cos A + sec A)² = 7 + tan²A + cot²A.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Expand squares (2m), use sin²+cos²=1 and reciprocal products (2m), apply identities (1m)."
+    },
+    {
+      "id": "bq10_4_mcq",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapter": "10. Light – Reflection and Refraction",
+      "type": "mcq",
+      "marks": 1,
+      "question": "SI unit of Power of a Lens is:",
+      "options": [
+        "Watt",
+        "Dioptre",
+        "Joule",
+        "Tesla"
+      ],
+      "correctIndex": 1,
+      "answer": "1 D = 1 m⁻¹."
+    },
+    {
+      "id": "bq10_4_s",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapter": "10. Light – Reflection and Refraction",
+      "type": "short",
+      "marks": 2,
+      "question": "State Snell's law of refraction and define refractive index.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "sin i / sin r = constant (1m); n = c/v (1m)."
+    },
+    {
+      "id": "bq10_4_l",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapter": "10. Light – Reflection and Refraction",
+      "type": "long",
+      "marks": 5,
+      "question": "An object 5 cm high is placed 20 cm in front of a convex lens of focal length 15 cm. Find position, nature, and size of image.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Lens formula ⇒ v = +60 cm (2m), magnification m = −3 (1.5m), inverted real image of 15 cm (1.5m)."
+    },
+    {
+      "id": "bq10_5_mcq",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapter": "12. Electricity",
+      "type": "mcq",
+      "marks": 1,
+      "question": "Two resistors of 2 Ω and 4 Ω connected in parallel give equivalent resistance:",
+      "options": [
+        "6 Ω",
+        "4/3 Ω",
+        "3 Ω",
+        "2 Ω"
+      ],
+      "correctIndex": 1,
+      "answer": "1/R = 1/2 + 1/4 = 3/4 ⇒ R = 4/3 Ω."
+    },
+    {
+      "id": "bq10_5_s",
       "className": "Class 10",
       "board": "BOTH",
       "subject": "Science",
       "chapter": "12. Electricity",
       "type": "short",
       "marks": 2,
-      "question": "State Ohm's Law and draw the shape of its V–I graph for an ohmic conductor.",
-      "answer": "Statement V = IR at constant temp (1m) + straight line through origin (1m)."
+      "question": "State Ohm's law and draw its V–I graph.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "V ∝ I at constant temperature (1m) + straight line through origin (1m)."
+    },
+    {
+      "id": "bq10_5_l",
+      "className": "Class 10",
+      "board": "BOTH",
+      "subject": "Science",
+      "chapter": "12. Electricity",
+      "type": "long",
+      "marks": 5,
+      "question": "Derive equivalent resistance for three resistors R₁, R₂, R₃ in (a) series and (b) parallel.",
+      "options": [],
+      "correctIndex": 0,
+      "answer": "Series derivation V=V₁+V₂+V₃ (2.5m) + Parallel derivation I=I₁+I₂+I₃ (2.5m)."
     }
   ]
 }
